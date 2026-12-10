@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Full-bleed background so the same art works as a maskable icon (safe zone: inner 80%). -->
+  <rect width="512" height="512" fill="#1d3557"/>
+  <!-- Compass ring with N tick -->
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#a8dadc" stroke-width="14"/>
+  <path d="M256 92 v38" stroke="#a8dadc" stroke-width="14" stroke-linecap="round"/>
+  <!-- Bearing needle pointing WSW-ish, toward a transmitter -->
+  <path d="M256 256 L148 300" stroke="#e63946" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="148" cy="300" r="22" fill="#e63946"/>
+  <!-- Antenna: mast with three elements -->
+  <path d="M256 256 V162" stroke="#f1faee" stroke-width="14" stroke-linecap="round"/>
+  <path d="M212 176 H300 M222 206 H290 M232 236 H280" stroke="#f1faee" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="16" fill="#f1faee"/>
+</svg>

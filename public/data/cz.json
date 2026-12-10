@@ -1,0 +1,3662 @@
+[
+ {
+  "id": "cz-adamov",
+  "name": "Adamov",
+  "lat": 49.2978,
+  "lon": 16.6728,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44",
+   "Regional 15 ch 32"
+  ],
+  "polarization": "H",
+  "erpKw": 0.003,
+  "groundM": 480
+ },
+ {
+  "id": "cz-albrechtice",
+  "name": "Albrechtice",
+  "lat": 50.865,
+  "lon": 15.0044,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 43"
+  ],
+  "polarization": "H",
+  "erpKw": 0.251,
+  "groundM": 622
+ },
+ {
+  "id": "cz-albrechtice-desna",
+  "name": "Albrechtice Desna",
+  "lat": 50.7514,
+  "lon": 15.2825,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 830
+ },
+ {
+  "id": "cz-as",
+  "name": "As",
+  "lat": 50.2339,
+  "lon": 12.2019,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 38",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "V",
+  "erpKw": 0.05,
+  "groundM": 755
+ },
+ {
+  "id": "cz-benesov-kozmice",
+  "name": "Benesov Kozmice",
+  "lat": 49.8272,
+  "lon": 14.7875,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 39.81,
+  "groundM": 528
+ },
+ {
+  "id": "cz-beroun",
+  "name": "Beroun",
+  "lat": 49.9708,
+  "lon": 14.0564,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 40",
+   "MUX 23 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 402
+ },
+ {
+  "id": "cz-beroun-lhotka",
+  "name": "Beroun Lhotka",
+  "lat": 49.9958,
+  "lon": 14.1075,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 0.316,
+  "groundM": 458
+ },
+ {
+  "id": "cz-beroun-vodojem",
+  "name": "Beroun Vodojem",
+  "lat": 49.9681,
+  "lon": 14.0553,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 27"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 331
+ },
+ {
+  "id": "cz-blansko",
+  "name": "Blansko",
+  "lat": 49.34,
+  "lon": 16.6447,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 38",
+   "MUX 23 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 404
+ },
+ {
+  "id": "cz-blansko-veselice",
+  "name": "Blansko Veselice",
+  "lat": 49.3892,
+  "lon": 16.7039,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 0.501,
+  "groundM": 582
+ },
+ {
+  "id": "cz-boskovice",
+  "name": "Boskovice",
+  "lat": 49.4881,
+  "lon": 16.6786,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 38",
+   "MUX 23 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 436
+ },
+ {
+  "id": "cz-boskovice-ns",
+  "name": "Boskovice Ns",
+  "lat": 49.4986,
+  "lon": 16.6339,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 0.05,
+  "groundM": 440
+ },
+ {
+  "id": "cz-brno",
+  "name": "Brno",
+  "lat": 49.37,
+  "lon": 16.8161,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 40",
+   "MUX 23 ch 33"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 600
+ },
+ {
+  "id": "cz-brno-barvicova",
+  "name": "Brno Barvicova",
+  "lat": 49.2025,
+  "lon": 16.5742,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 46"
+  ],
+  "polarization": "V",
+  "erpKw": 10,
+  "groundM": 323
+ },
+ {
+  "id": "cz-brno-hady",
+  "name": "Brno Hady",
+  "lat": 49.22234,
+  "lon": 16.67448,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 40",
+   "MUX 23 ch 29",
+   "MUX 23 ch 33",
+   "MUX 24 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 19.95,
+  "groundM": 424
+ },
+ {
+  "id": "cz-brno-jihlavska",
+  "name": "Brno Jihlavska",
+  "lat": 49.1756,
+  "lon": 16.5706,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 46",
+   "Regional 7 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 281
+ },
+ {
+  "id": "cz-brno-malomerice",
+  "name": "Brno Malomerice",
+  "lat": 49.2231,
+  "lon": 16.6469,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 214
+ },
+ {
+  "id": "cz-brno-mesto",
+  "name": "Brno Mesto",
+  "lat": 49.1989,
+  "lon": 16.5797,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 40",
+   "MUX 23 ch 33"
+  ],
+  "polarization": "V",
+  "erpKw": 10,
+  "groundM": 305
+ },
+ {
+  "id": "cz-broumov",
+  "name": "Broumov",
+  "lat": 50.5678,
+  "lon": 16.2658,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 672
+ },
+ {
+  "id": "cz-broumov-ruprechtice",
+  "name": "Broumov Ruprechtice",
+  "lat": 50.6611,
+  "lon": 16.2814,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 874
+ },
+ {
+  "id": "cz-brtnice-rokstejn",
+  "name": "Brtnice Rokstejn",
+  "lat": 49.3039,
+  "lon": 15.6853,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 560
+ },
+ {
+  "id": "cz-brumov-bylnice",
+  "name": "Brumov Bylnice",
+  "lat": 49.0936,
+  "lon": 18.0203,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 360
+ },
+ {
+  "id": "cz-brumov-bylnice-cetin",
+  "name": "Brumov Bylnice Cetin",
+  "lat": 49.065,
+  "lon": 18.04,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 0.501,
+  "groundM": 532
+ },
+ {
+  "id": "cz-bruntal-cas",
+  "name": "Bruntal Cas",
+  "lat": 49.9986,
+  "lon": 17.4706,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 0.316,
+  "groundM": 560
+ },
+ {
+  "id": "cz-buchov",
+  "name": "Buchov",
+  "lat": 49.6072,
+  "lon": 14.6639,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 19.95,
+  "groundM": 674
+ },
+ {
+  "id": "cz-bystrice-nad-pernstejnem",
+  "name": "Bystrice nad Pernstejnem",
+  "lat": 49.5236,
+  "lon": 16.2678,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 545
+ },
+ {
+  "id": "cz-bystrice-nad-pernstejnem-2",
+  "name": "Bystrice nad Pernstejnem",
+  "lat": 49.5117,
+  "lon": 16.2475,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 567
+ },
+ {
+  "id": "cz-ceska-lipa-spicak",
+  "name": "Ceska Lipa Spicak",
+  "lat": 50.7028,
+  "lon": 14.5494,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 43",
+   "Regional 11 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 3.162,
+  "groundM": 419
+ },
+ {
+  "id": "cz-ceska-trebova-vysina",
+  "name": "Ceska Trebova Vysina",
+  "lat": 49.9067,
+  "lon": 16.4342,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 420
+ },
+ {
+  "id": "cz-ceske-budejovice",
+  "name": "Ceske Budejovice",
+  "lat": 48.86672,
+  "lon": 14.28182,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 27",
+   "MUX 23 ch 22",
+   "MUX 24 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 1075
+ },
+ {
+  "id": "cz-ceske-budejovice-komin",
+  "name": "Ceske Budejovice Komin",
+  "lat": 48.9864,
+  "lon": 14.5028,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 402
+ },
+ {
+  "id": "cz-ceske-budejovice-vcelna-2",
+  "name": "Ceske Budejovice Vcelna 2",
+  "lat": 48.91485,
+  "lon": 14.45375,
+  "country": "CZ",
+  "channels": [
+   "Regional 1 ch 46",
+   "Regional 8 ch 33"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 484
+ },
+ {
+  "id": "cz-cesky-krumlov",
+  "name": "Cesky Krumlov",
+  "lat": 48.8356,
+  "lon": 14.3372,
+  "country": "CZ",
+  "channels": [
+   "Regional 18 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 0.251,
+  "groundM": 550
+ },
+ {
+  "id": "cz-cesky-krumlov-plesivec",
+  "name": "Cesky Krumlov Plesivec",
+  "lat": 48.8003,
+  "lon": 14.3086,
+  "country": "CZ",
+  "channels": [
+   "Regional 1 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.05,
+  "groundM": 531
+ },
+ {
+  "id": "cz-cesky-krumlov-vodojem",
+  "name": "Cesky Krumlov Vodojem",
+  "lat": 48.8294,
+  "lon": 14.3267,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 597
+ },
+ {
+  "id": "cz-cheb",
+  "name": "Cheb",
+  "lat": 50.0694,
+  "lon": 12.3081,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 38",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 19.95,
+  "groundM": 634
+ },
+ {
+  "id": "cz-chocerady",
+  "name": "Chocerady",
+  "lat": 49.8683,
+  "lon": 14.7981,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 37",
+   "MUX 22 ch 27",
+   "MUX 23 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 0.005,
+  "groundM": 350
+ },
+ {
+  "id": "cz-chomutov",
+  "name": "Chomutov",
+  "lat": 50.5486,
+  "lon": 13.4619,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 33",
+   "MUX 22 ch 38",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 31.62,
+  "groundM": 846
+ },
+ {
+  "id": "cz-chotebor",
+  "name": "Chotebor",
+  "lat": 49.7117,
+  "lon": 15.6764,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 543
+ },
+ {
+  "id": "cz-dacice-cerveny-vrch",
+  "name": "Dacice Cerveny Vrch",
+  "lat": 49.0883,
+  "lon": 15.4286,
+  "country": "CZ",
+  "channels": [
+   "Regional 14 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 509
+ },
+ {
+  "id": "cz-dacice-urbanecky-vrch",
+  "name": "Dacice Urbanecky Vrch",
+  "lat": 49.0383,
+  "lon": 15.4139,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 0.199,
+  "groundM": 560
+ },
+ {
+  "id": "cz-decin",
+  "name": "Decin",
+  "lat": 50.7697,
+  "lon": 14.1758,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 33",
+   "MUX 22 ch 25",
+   "MUX 23 ch 31",
+   "Regional 8 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 355
+ },
+ {
+  "id": "cz-decin-chlum",
+  "name": "Decin Chlum",
+  "lat": 50.7572,
+  "lon": 14.2292,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 0.398,
+  "groundM": 439
+ },
+ {
+  "id": "cz-decin-sokoli-vrch",
+  "name": "Decin Sokoli Vrch",
+  "lat": 50.7806,
+  "lon": 14.2711,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 3.981,
+  "groundM": 499
+ },
+ {
+  "id": "cz-dolni-cerekev",
+  "name": "Dolni Cerekev",
+  "lat": 49.3439,
+  "lon": 15.4403,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 567
+ },
+ {
+  "id": "cz-dolni-dobrouc-ns",
+  "name": "Dolni Dobrouc Ns",
+  "lat": 49.995,
+  "lon": 16.5008,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 385
+ },
+ {
+  "id": "cz-domazlice",
+  "name": "Domazlice",
+  "lat": 49.4722,
+  "lon": 12.7781,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 34",
+   "MUX 23 ch 31"
+  ],
+  "erpKw": 10,
+  "groundM": 685
+ },
+ {
+  "id": "cz-domazlice-cerchov",
+  "name": "Domazlice Cerchov",
+  "lat": 49.3828,
+  "lon": 12.7853,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 43"
+  ],
+  "polarization": "H",
+  "erpKw": 19.95,
+  "groundM": 1030
+ },
+ {
+  "id": "cz-domazlice-vesela-hora",
+  "name": "Domazlice Vesela Hora",
+  "lat": 49.4183,
+  "lon": 12.9108,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 587
+ },
+ {
+  "id": "cz-frenstat-pod-radhostem",
+  "name": "Frenstat pod Radhostem",
+  "lat": 49.5272,
+  "lon": 18.1608,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42",
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 916
+ },
+ {
+  "id": "cz-frydek",
+  "name": "Frydek",
+  "lat": 49.54648,
+  "lon": 18.4487,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 31",
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 25.12,
+  "groundM": 1313
+ },
+ {
+  "id": "cz-frydlant-v-cechach",
+  "name": "Frydlant v Cechach",
+  "lat": 50.9353,
+  "lon": 15.0761,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 390
+ },
+ {
+  "id": "cz-halenkov",
+  "name": "Halenkov",
+  "lat": 49.3169,
+  "lon": 18.1539,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 454
+ },
+ {
+  "id": "cz-hanusovice",
+  "name": "Hanusovice",
+  "lat": 50.0978,
+  "lon": 16.9169,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 0.501,
+  "groundM": 642
+ },
+ {
+  "id": "cz-hanusovice-skola",
+  "name": "Hanusovice Skola",
+  "lat": 50.0744,
+  "lon": 16.9311,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 398
+ },
+ {
+  "id": "cz-havlickuv-brod",
+  "name": "Havlickuv Brod",
+  "lat": 49.5969,
+  "lon": 15.5789,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 442
+ },
+ {
+  "id": "cz-havlickuv-brod-komin",
+  "name": "Havlickuv Brod Komin",
+  "lat": 49.5969,
+  "lon": 15.5831,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 438
+ },
+ {
+  "id": "cz-hejnice",
+  "name": "Hejnice",
+  "lat": 50.8867,
+  "lon": 15.19417,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 32",
+   "MUX 22 ch 23",
+   "MUX 23 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 472
+ },
+ {
+  "id": "cz-hlubocky-ns",
+  "name": "Hlubocky Ns",
+  "lat": 49.6239,
+  "lon": 17.4,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 350
+ },
+ {
+  "id": "cz-hodonin-kapansko",
+  "name": "Hodonin Kapansko",
+  "lat": 48.8836,
+  "lon": 17.0008,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42",
+   "MUX 24 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 280
+ },
+ {
+  "id": "cz-holoubkov",
+  "name": "Holoubkov",
+  "lat": 49.7756,
+  "lon": 13.6903,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 30",
+   "MUX 24 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 0.003,
+  "groundM": 445
+ },
+ {
+  "id": "cz-horni-lipova",
+  "name": "Horni Lipova",
+  "lat": 50.2247,
+  "lon": 17.0828,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 554
+ },
+ {
+  "id": "cz-hradec-kralove",
+  "name": "Hradec Kralove",
+  "lat": 50.1786,
+  "lon": 15.8397,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 231
+ },
+ {
+  "id": "cz-hradec-kralove-chlum",
+  "name": "Hradec Kralove Chlum",
+  "lat": 50.2786,
+  "lon": 15.74,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 334
+ },
+ {
+  "id": "cz-hradec-kralove-hodesovice",
+  "name": "Hradec Kralove Hodesovice",
+  "lat": 50.1425,
+  "lon": 15.8964,
+  "country": "CZ",
+  "channels": [
+   "MUX 22 ch 41",
+   "Regional 8 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 287
+ },
+ {
+  "id": "cz-hradec-nad-moravici",
+  "name": "Hradec nad Moravici",
+  "lat": 49.8747,
+  "lon": 17.8839,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 325
+ },
+ {
+  "id": "cz-hranice",
+  "name": "Hranice",
+  "lat": 49.5589,
+  "lon": 17.7667,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 0.251,
+  "groundM": 304
+ },
+ {
+  "id": "cz-hronov",
+  "name": "Hronov",
+  "lat": 50.4869,
+  "lon": 16.1753,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 36",
+   "MUX 22 ch 29",
+   "MUX 23 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 484
+ },
+ {
+  "id": "cz-humpolec-komin",
+  "name": "Humpolec Komin",
+  "lat": 49.5383,
+  "lon": 15.3458,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 33"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 547
+ },
+ {
+  "id": "cz-husinec",
+  "name": "Husinec",
+  "lat": 49.0558,
+  "lon": 13.9767,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 40",
+   "MUX 23 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 597
+ },
+ {
+  "id": "cz-huslenky",
+  "name": "Huslenky",
+  "lat": 49.3222,
+  "lon": 18.0967,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 40",
+   "MUX 23 ch 33"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 701
+ },
+ {
+  "id": "cz-hutisko-solanec",
+  "name": "Hutisko Solanec",
+  "lat": 49.435,
+  "lon": 18.22,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 0.501,
+  "groundM": 566
+ },
+ {
+  "id": "cz-jablonec-nad-jizerou",
+  "name": "Jablonec nad Jizerou",
+  "lat": 50.6936,
+  "lon": 15.4169,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 31",
+   "MUX 24 ch 43"
+  ],
+  "polarization": "H",
+  "erpKw": 0.001,
+  "groundM": 688
+ },
+ {
+  "id": "cz-jablonec-nad-nisou-ces",
+  "name": "Jablonec nad Nisou Ces",
+  "lat": 50.7114,
+  "lon": 15.2356,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 43"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 864
+ },
+ {
+  "id": "cz-jablonec-nn",
+  "name": "Jablonec Nn",
+  "lat": 50.7164,
+  "lon": 15.175,
+  "country": "CZ",
+  "channels": [
+   "Regional 8 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 581
+ },
+ {
+  "id": "cz-jablonne-nad-orlici",
+  "name": "Jablonne nad Orlici",
+  "lat": 50.0331,
+  "lon": 16.5942,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 27",
+   "MUX 23 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 515
+ },
+ {
+  "id": "cz-jablunka",
+  "name": "Jablunka",
+  "lat": 49.4025,
+  "lon": 17.9744,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 24",
+   "MUX 22 ch 41",
+   "MUX 23 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 565
+ },
+ {
+  "id": "cz-jablunkov-bezrucova",
+  "name": "Jablunkov Bezrucova",
+  "lat": 49.5794,
+  "lon": 18.7692,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 400
+ },
+ {
+  "id": "cz-jachymov",
+  "name": "Jachymov",
+  "lat": 50.39635,
+  "lon": 12.96773,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 38",
+   "MUX 23 ch 31",
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 50.12,
+  "groundM": 1243
+ },
+ {
+  "id": "cz-jemnice",
+  "name": "Jemnice",
+  "lat": 49.0258,
+  "lon": 15.5842,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 515
+ },
+ {
+  "id": "cz-jesenik",
+  "name": "Jesenik",
+  "lat": 50.0831,
+  "lon": 17.2308,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 1491
+ },
+ {
+  "id": "cz-jesenik-studnicni-vrch",
+  "name": "Jesenik Studnicni Vrch",
+  "lat": 50.2581,
+  "lon": 17.1669,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 0.501,
+  "groundM": 990
+ },
+ {
+  "id": "cz-jesenik-zlaty-chlum",
+  "name": "Jesenik Zlaty Chlum",
+  "lat": 50.2381,
+  "lon": 17.2375,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 41",
+   "MUX 24 ch 44"
+  ],
+  "polarization": "V",
+  "erpKw": 0.1,
+  "groundM": 875
+ },
+ {
+  "id": "cz-jihlava",
+  "name": "Jihlava",
+  "lat": 49.2211,
+  "lon": 15.3394,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 835
+ },
+ {
+  "id": "cz-jihlava-hosov",
+  "name": "Jihlava Hosov",
+  "lat": 49.3886,
+  "lon": 15.5389,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 591
+ },
+ {
+  "id": "cz-jihlava-jenikov",
+  "name": "Jihlava Jenikov",
+  "lat": 49.4856,
+  "lon": 15.4994,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 702
+ },
+ {
+  "id": "cz-jihlava-rudny",
+  "name": "Jihlava Rudny",
+  "lat": 49.4342,
+  "lon": 15.5786,
+  "country": "CZ",
+  "channels": [
+   "Regional 8 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 605
+ },
+ {
+  "id": "cz-jince",
+  "name": "Jince",
+  "lat": 49.7828,
+  "lon": 13.9714,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 29",
+   "MUX 22 ch 28",
+   "MUX 23 ch 35"
+  ],
+  "polarization": "V",
+  "erpKw": 0.01,
+  "groundM": 440
+ },
+ {
+  "id": "cz-jindrichovice-pod-smrkem",
+  "name": "Jindrichovice pod Smrkem",
+  "lat": 50.9383,
+  "lon": 15.2406,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 33",
+   "MUX 22 ch 28",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 566
+ },
+ {
+  "id": "cz-jindrichuv-hradec-polikno",
+  "name": "Jindrichuv Hradec Polikno",
+  "lat": 49.1167,
+  "lon": 14.9631,
+  "country": "CZ",
+  "channels": [
+   "Regional 14 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 0.199,
+  "groundM": 536
+ },
+ {
+  "id": "cz-jindrichuv-hradec-polikno-2",
+  "name": "Jindrichuv Hradec Polikno 2",
+  "lat": 49.1136,
+  "lon": 14.9639,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 530
+ },
+ {
+  "id": "cz-jiretin-pod-jedlovou",
+  "name": "Jiretin pod Jedlovou",
+  "lat": 50.8569,
+  "lon": 14.5608,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26"
+  ],
+  "polarization": "V",
+  "erpKw": 0.1,
+  "groundM": 774
+ },
+ {
+  "id": "cz-kamenice-nad-lipou",
+  "name": "Kamenice nad Lipou",
+  "lat": 49.3047,
+  "lon": 15.0667,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 600
+ },
+ {
+  "id": "cz-kamyk-nad-vltavou",
+  "name": "Kamyk nad Vltavou",
+  "lat": 49.6369,
+  "lon": 14.2469,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 33",
+   "MUX 24 ch 35",
+   "Regional 1 ch 30",
+   "Regional 16 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 0.005,
+  "groundM": 329
+ },
+ {
+  "id": "cz-kaplice-omlenice",
+  "name": "Kaplice Omlenice",
+  "lat": 48.7278,
+  "lon": 14.4414,
+  "country": "CZ",
+  "channels": [
+   "Regional 1 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 708
+ },
+ {
+  "id": "cz-karlovy-vary",
+  "name": "Karlovy Vary",
+  "lat": 50.2275,
+  "lon": 12.8867,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 34",
+   "MUX 23 ch 24",
+   "MUX 23 ch 31",
+   "Regional 8 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 0.501,
+  "groundM": 554
+ },
+ {
+  "id": "cz-karlovy-vary-bohatice",
+  "name": "Karlovy Vary Bohatice",
+  "lat": 50.2431,
+  "lon": 12.8844,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 43"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 403
+ },
+ {
+  "id": "cz-kdyne",
+  "name": "Kdyne",
+  "lat": 49.3958,
+  "lon": 13.0756,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 34",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 773
+ },
+ {
+  "id": "cz-kladno",
+  "name": "Kladno",
+  "lat": 50.1369,
+  "lon": 14.0778,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 412
+ },
+ {
+  "id": "cz-klatovy-doubrava",
+  "name": "Klatovy Doubrava",
+  "lat": 49.4275,
+  "lon": 13.2067,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 0.251,
+  "groundM": 709
+ },
+ {
+  "id": "cz-klatovy-hurka",
+  "name": "Klatovy Hurka",
+  "lat": 49.39515,
+  "lon": 13.2719,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 34",
+   "MUX 23 ch 31",
+   "Regional 22 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.05,
+  "groundM": 498
+ },
+ {
+  "id": "cz-klatovy-sobetice",
+  "name": "Klatovy Sobetice",
+  "lat": 49.3778,
+  "lon": 13.3161,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 431
+ },
+ {
+  "id": "cz-komarov",
+  "name": "Komarov",
+  "lat": 49.7961,
+  "lon": 13.8578,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 475
+ },
+ {
+  "id": "cz-koprivna",
+  "name": "Koprivna",
+  "lat": 50.0458,
+  "lon": 16.9486,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 572
+ },
+ {
+  "id": "cz-kraliky",
+  "name": "Kraliky",
+  "lat": 50.0519,
+  "lon": 16.6892,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 43"
+  ],
+  "polarization": "V",
+  "erpKw": 0.019,
+  "groundM": 995
+ },
+ {
+  "id": "cz-kraliky-s24",
+  "name": "Kraliky S24",
+  "lat": 50.0508,
+  "lon": 16.6931,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 0.316,
+  "groundM": 989
+ },
+ {
+  "id": "cz-kraslice-snezna",
+  "name": "Kraslice Snezna",
+  "lat": 50.3114,
+  "lon": 12.5053,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 34",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 692
+ },
+ {
+  "id": "cz-kutna-hora-rozhledna",
+  "name": "Kutna Hora Rozhledna",
+  "lat": 49.9708,
+  "lon": 15.285,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 0.251,
+  "groundM": 325
+ },
+ {
+  "id": "cz-labska",
+  "name": "Labska",
+  "lat": 50.7178,
+  "lon": 15.5947,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 27",
+   "MUX 22 ch 36",
+   "MUX 23 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 853
+ },
+ {
+  "id": "cz-ledec-nad-sazavou",
+  "name": "Ledec nad Sazavou",
+  "lat": 49.6953,
+  "lon": 15.2683,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 27",
+   "MUX 23 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 0.012,
+  "groundM": 422
+ },
+ {
+  "id": "cz-letohrad",
+  "name": "Letohrad",
+  "lat": 50.0322,
+  "lon": 16.5256,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 30",
+   "MUX 22 ch 27",
+   "MUX 23 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 415
+ },
+ {
+  "id": "cz-letovice-zamek",
+  "name": "Letovice Zamek",
+  "lat": 49.5431,
+  "lon": 16.575,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 372
+ },
+ {
+  "id": "cz-liberec",
+  "name": "Liberec",
+  "lat": 50.7328,
+  "lon": 14.98492,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 31",
+   "MUX 24 ch 43"
+  ],
+  "polarization": "H",
+  "erpKw": 31.62,
+  "groundM": 1012
+ },
+ {
+  "id": "cz-liberec-mesto",
+  "name": "Liberec Mesto",
+  "lat": 50.76345,
+  "lon": 15.05375,
+  "country": "CZ",
+  "channels": [
+   "Regional 8 ch 46",
+   "Regional 11 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.316,
+  "groundM": 367
+ },
+ {
+  "id": "cz-litomerice-michalovice",
+  "name": "Litomerice Michalovice",
+  "lat": 50.5364,
+  "lon": 14.0939,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 0.158,
+  "groundM": 320
+ },
+ {
+  "id": "cz-litomysl",
+  "name": "Litomysl",
+  "lat": 49.8686,
+  "lon": 16.3053,
+  "country": "CZ",
+  "channels": [
+   "Regional 5 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 0.003,
+  "groundM": 363
+ },
+ {
+  "id": "cz-loket",
+  "name": "Loket",
+  "lat": 50.1911,
+  "lon": 12.7547,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 27"
+  ],
+  "polarization": "V",
+  "erpKw": 0.019,
+  "groundM": 465
+ },
+ {
+  "id": "cz-loucovice",
+  "name": "Loucovice",
+  "lat": 48.6047,
+  "lon": 14.2383,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 27",
+   "MUX 23 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 895
+ },
+ {
+  "id": "cz-luhacovice-branka",
+  "name": "Luhacovice Branka",
+  "lat": 49.0972,
+  "lon": 17.755,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 0.05,
+  "groundM": 295
+ },
+ {
+  "id": "cz-marianske-lazne",
+  "name": "Marianske Lazne",
+  "lat": 49.9686,
+  "lon": 12.6997,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 38",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 635
+ },
+ {
+  "id": "cz-marianske-lazne-dylen",
+  "name": "Marianske Lazne Dylen",
+  "lat": 49.9681,
+  "lon": 12.5031,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 50.12,
+  "groundM": 936
+ },
+ {
+  "id": "cz-mikulov",
+  "name": "Mikulov",
+  "lat": 48.8694,
+  "lon": 16.6503,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 40",
+   "MUX 23 ch 33"
+  ],
+  "polarization": "H",
+  "erpKw": 25.12,
+  "groundM": 550
+ },
+ {
+  "id": "cz-milicin",
+  "name": "Milicin",
+  "lat": 49.5611,
+  "lon": 14.6656,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 19.95,
+  "groundM": 650
+ },
+ {
+  "id": "cz-modra",
+  "name": "Modra",
+  "lat": 50.7731,
+  "lon": 14.0847,
+  "country": "CZ",
+  "channels": [
+   "MUX 22 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 0.05,
+  "groundM": 510
+ },
+ {
+  "id": "cz-moravske-budejovice",
+  "name": "Moravske Budejovice",
+  "lat": 49.0497,
+  "lon": 15.8133,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 471
+ },
+ {
+  "id": "cz-most",
+  "name": "Most",
+  "lat": 50.5144,
+  "lon": 13.625,
+  "country": "CZ",
+  "channels": [
+   "Regional 8 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 359
+ },
+ {
+  "id": "cz-most-hnevin",
+  "name": "Most Hnevin",
+  "lat": 50.5206,
+  "lon": 13.6347,
+  "country": "CZ",
+  "channels": [
+   "Regional 9 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 390
+ },
+ {
+  "id": "cz-mosty-u-jablunkova",
+  "name": "Mosty u Jablunkova",
+  "lat": 49.51305,
+  "lon": 18.75555,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 33",
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 0.05,
+  "groundM": 556
+ },
+ {
+  "id": "cz-nachod",
+  "name": "Nachod",
+  "lat": 50.4047,
+  "lon": 16.17813,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 27",
+   "MUX 23 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 0.05,
+  "groundM": 525
+ },
+ {
+  "id": "cz-nachod-dobrosov",
+  "name": "Nachod Dobrosov",
+  "lat": 50.4003,
+  "lon": 16.1928,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 0.158,
+  "groundM": 619
+ },
+ {
+  "id": "cz-nachod-kladska",
+  "name": "Nachod Kladska",
+  "lat": 50.4183,
+  "lon": 16.1711,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 344
+ },
+ {
+  "id": "cz-namest-nad-oslavou",
+  "name": "Namest nad Oslavou",
+  "lat": 49.20315,
+  "lon": 16.14875,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 40",
+   "MUX 23 ch 33",
+   "Regional 11 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 417
+ },
+ {
+  "id": "cz-nemanice",
+  "name": "Nemanice",
+  "lat": 49.4717,
+  "lon": 12.7303,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 34",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 770
+ },
+ {
+  "id": "cz-nove-mesto-na-morave",
+  "name": "Nove Mesto na Morave",
+  "lat": 49.5714,
+  "lon": 16.0514,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 656
+ },
+ {
+  "id": "cz-novy-hrozenkov",
+  "name": "Novy Hrozenkov",
+  "lat": 49.3514,
+  "lon": 18.21,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 43",
+   "MUX 23 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 658
+ },
+ {
+  "id": "cz-nyrsko",
+  "name": "Nyrsko",
+  "lat": 49.2761,
+  "lon": 13.13,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 34",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.015,
+  "groundM": 663
+ },
+ {
+  "id": "cz-okrouhlice",
+  "name": "Okrouhlice",
+  "lat": 49.6375,
+  "lon": 15.4875,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 431
+ },
+ {
+  "id": "cz-olomouc",
+  "name": "Olomouc",
+  "lat": 49.6419,
+  "lon": 17.3686,
+  "country": "CZ",
+  "channels": [
+   "Regional 8 ch 32"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 429
+ },
+ {
+  "id": "cz-olomouc-slavonin",
+  "name": "Olomouc Slavonin",
+  "lat": 49.5689,
+  "lon": 17.2197,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 255
+ },
+ {
+  "id": "cz-olomouc-tabulovy-vrch",
+  "name": "Olomouc Tabulovy Vrch",
+  "lat": 49.5789,
+  "lon": 17.23,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 242
+ },
+ {
+  "id": "cz-opava-hlubocec-hurka",
+  "name": "Opava Hlubocec Hurka",
+  "lat": 49.85,
+  "lon": 17.9611,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 39.81,
+  "groundM": 526
+ },
+ {
+  "id": "cz-ostrava",
+  "name": "Ostrava",
+  "lat": 49.8614,
+  "lon": 18.2125,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 22 ch 37",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 287
+ },
+ {
+  "id": "cz-ostrava-lanova",
+  "name": "Ostrava Lanova",
+  "lat": 49.8456,
+  "lon": 18.3089,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 274
+ },
+ {
+  "id": "cz-ostrava-slezska-ostrava",
+  "name": "Ostrava Slezska Ostrava",
+  "lat": 49.8475,
+  "lon": 18.30542,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 31",
+   "Regional 11 ch 27"
+  ],
+  "polarization": "H",
+  "erpKw": 3.162,
+  "groundM": 275
+ },
+ {
+  "id": "cz-pacov",
+  "name": "Pacov",
+  "lat": 49.4778,
+  "lon": 14.9928,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 600
+ },
+ {
+  "id": "cz-pardubice",
+  "name": "Pardubice",
+  "lat": 49.8225,
+  "lon": 15.7375,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 614
+ },
+ {
+  "id": "cz-pardubice-slatinany",
+  "name": "Pardubice Slatinany",
+  "lat": 49.9278,
+  "lon": 15.8114,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 19.95,
+  "groundM": 265
+ },
+ {
+  "id": "cz-pardubice-tkb",
+  "name": "Pardubice Tkb",
+  "lat": 50.0394,
+  "lon": 15.7675,
+  "country": "CZ",
+  "channels": [
+   "Regional 8 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 218
+ },
+ {
+  "id": "cz-pardubice-visnovka",
+  "name": "Pardubice Visnovka",
+  "lat": 50.0289,
+  "lon": 15.7767,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 221
+ },
+ {
+  "id": "cz-pelechov",
+  "name": "Pelechov",
+  "lat": 50.6375,
+  "lon": 15.2664,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39"
+  ],
+  "polarization": "V",
+  "erpKw": 0.1,
+  "groundM": 350
+ },
+ {
+  "id": "cz-pelhrimov-hodejovicka-vod",
+  "name": "Pelhrimov Hodejovicka Vod",
+  "lat": 49.4378,
+  "lon": 15.2164,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 0.251,
+  "groundM": 526
+ },
+ {
+  "id": "cz-pelhrimov-kremesnik",
+  "name": "Pelhrimov Kremesnik",
+  "lat": 49.4036,
+  "lon": 15.3269,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 765
+ },
+ {
+  "id": "cz-pelhrimov-polni-dvur",
+  "name": "Pelhrimov Polni Dvur",
+  "lat": 49.4169,
+  "lon": 15.2314,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 523
+ },
+ {
+  "id": "cz-pisek",
+  "name": "Pisek",
+  "lat": 49.2972,
+  "lon": 14.1261,
+  "country": "CZ",
+  "channels": [
+   "Regional 1 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 0.05,
+  "groundM": 411
+ },
+ {
+  "id": "cz-pisek-komin",
+  "name": "Pisek Komin",
+  "lat": 49.29,
+  "lon": 14.1542,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 43"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 385
+ },
+ {
+  "id": "cz-plzen",
+  "name": "Plzen",
+  "lat": 49.9956,
+  "lon": 13.0794,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 34",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 710
+ },
+ {
+  "id": "cz-plzen-mesto",
+  "name": "Plzen Mesto",
+  "lat": 49.8031,
+  "lon": 13.3414,
+  "country": "CZ",
+  "channels": [
+   "Regional 8 ch 28"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 503
+ },
+ {
+  "id": "cz-plzen-sytna",
+  "name": "Plzen Sytna",
+  "lat": 49.7808,
+  "lon": 13.3514,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 43",
+   "Regional 11 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 31.62,
+  "groundM": 439
+ },
+ {
+  "id": "cz-polna",
+  "name": "Polna",
+  "lat": 49.4856,
+  "lon": 15.6942,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 521
+ },
+ {
+  "id": "cz-prachatice",
+  "name": "Prachatice",
+  "lat": 49.02655,
+  "lon": 13.9942,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 29",
+   "Regional 11 ch 47"
+  ],
+  "erpKw": 0.031,
+  "groundM": 680
+ },
+ {
+  "id": "cz-prachatice-kreplice",
+  "name": "Prachatice Kreplice",
+  "lat": 49.0092,
+  "lon": 13.965,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 0.501,
+  "groundM": 919
+ },
+ {
+  "id": "cz-praha",
+  "name": "Praha",
+  "lat": 49.9367,
+  "lon": 14.3558,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 32",
+   "MUX 22 ch 40",
+   "MUX 23 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 399
+ },
+ {
+  "id": "cz-praha-butovice",
+  "name": "Praha Butovice",
+  "lat": 50.0506,
+  "lon": 14.3436,
+  "country": "CZ",
+  "channels": [
+   "Regional 6 ch 21"
+  ],
+  "polarization": "V",
+  "erpKw": 0.1,
+  "groundM": 325
+ },
+ {
+  "id": "cz-praha-city-tower",
+  "name": "Praha City Tower",
+  "lat": 50.0503,
+  "lon": 14.4361,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42",
+   "Regional 7 ch 36"
+  ],
+  "polarization": "V",
+  "erpKw": 10,
+  "groundM": 268
+ },
+ {
+  "id": "cz-praha-devin",
+  "name": "Praha Devin",
+  "lat": 50.0525,
+  "lon": 14.3994,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 27"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 303
+ },
+ {
+  "id": "cz-praha-ladvi",
+  "name": "Praha Ladvi",
+  "lat": 50.1364,
+  "lon": 14.4656,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 19.95,
+  "groundM": 359
+ },
+ {
+  "id": "cz-praha-malesicka",
+  "name": "Praha Malesicka",
+  "lat": 50.0858,
+  "lon": 14.4664,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 0.489,
+  "groundM": 259
+ },
+ {
+  "id": "cz-praha-mesto",
+  "name": "Praha Mesto",
+  "lat": 50.0811,
+  "lon": 14.4511,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 40",
+   "MUX 23 ch 23",
+   "Regional 4 ch 46",
+   "Regional 12 ch 47"
+  ],
+  "polarization": "V",
+  "erpKw": 31.62,
+  "groundM": 258
+ },
+ {
+  "id": "cz-praha-novodvorska",
+  "name": "Praha Novodvorska",
+  "lat": 50.0164,
+  "lon": 14.4511,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 305
+ },
+ {
+  "id": "cz-praha-zlicin",
+  "name": "Praha Zlicin",
+  "lat": 50.0511,
+  "lon": 14.2831,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 386
+ },
+ {
+  "id": "cz-prerov-cekyne",
+  "name": "Prerov Cekyne",
+  "lat": 49.4928,
+  "lon": 17.4178,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 0.251,
+  "groundM": 286
+ },
+ {
+  "id": "cz-prerov-vinary",
+  "name": "Prerov Vinary",
+  "lat": 49.4889,
+  "lon": 17.4589,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 240
+ },
+ {
+  "id": "cz-pribram",
+  "name": "Pribram",
+  "lat": 49.6594,
+  "lon": 13.8189,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 862
+ },
+ {
+  "id": "cz-pribram-brezove-hory",
+  "name": "Pribram Brezove Hory",
+  "lat": 49.6856,
+  "lon": 13.9969,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 33",
+   "MUX 22 ch 36",
+   "MUX 23 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 555
+ },
+ {
+  "id": "cz-pribram-cechovska",
+  "name": "Pribram Cechovska",
+  "lat": 49.6747,
+  "lon": 13.9956,
+  "country": "CZ",
+  "channels": [
+   "Regional 16 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 515
+ },
+ {
+  "id": "cz-pribram-hvezdarna",
+  "name": "Pribram Hvezdarna",
+  "lat": 49.6944,
+  "lon": 14.0222,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 0.079,
+  "groundM": 560
+ },
+ {
+  "id": "cz-pribyslav",
+  "name": "Pribyslav",
+  "lat": 49.5644,
+  "lon": 15.7031,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 526
+ },
+ {
+  "id": "cz-prostejov-drzovice",
+  "name": "Prostejov Drzovice",
+  "lat": 49.4989,
+  "lon": 17.1464,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 273
+ },
+ {
+  "id": "cz-rakovnik",
+  "name": "Rakovnik",
+  "lat": 50.0956,
+  "lon": 13.7347,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 34",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 366
+ },
+ {
+  "id": "cz-rakovnik-loustin",
+  "name": "Rakovnik Loustin",
+  "lat": 50.1644,
+  "lon": 13.7933,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 63.09,
+  "groundM": 529
+ },
+ {
+  "id": "cz-raspenava",
+  "name": "Raspenava",
+  "lat": 50.9136,
+  "lon": 15.1564,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26"
+  ],
+  "polarization": "V",
+  "erpKw": 5.011,
+  "groundM": 494
+ },
+ {
+  "id": "cz-rokycany",
+  "name": "Rokycany",
+  "lat": 49.7442,
+  "lon": 13.5928,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26"
+  ],
+  "polarization": "V",
+  "erpKw": 0.001,
+  "groundM": 365
+ },
+ {
+  "id": "cz-rokycany-arbesova",
+  "name": "Rokycany Arbesova",
+  "lat": 49.745,
+  "lon": 13.5808,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 27"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 354
+ },
+ {
+  "id": "cz-rosice",
+  "name": "Rosice",
+  "lat": 49.1933,
+  "lon": 16.4303,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 400
+ },
+ {
+  "id": "cz-rotava",
+  "name": "Rotava",
+  "lat": 50.2967,
+  "lon": 12.5697,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 38",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.005,
+  "groundM": 570
+ },
+ {
+  "id": "cz-rozmital-pod-tremsinem",
+  "name": "Rozmital pod Tremsinem",
+  "lat": 49.6247,
+  "lon": 13.86,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 0.501,
+  "groundM": 578
+ },
+ {
+  "id": "cz-sazava",
+  "name": "Sazava",
+  "lat": 49.8822,
+  "lon": 14.8917,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 40",
+   "MUX 23 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 435
+ },
+ {
+  "id": "cz-slavicin",
+  "name": "Slavicin",
+  "lat": 49.0819,
+  "lon": 17.8664,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 428
+ },
+ {
+  "id": "cz-sluknov",
+  "name": "Sluknov",
+  "lat": 50.9992,
+  "lon": 14.5094,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 33",
+   "MUX 22 ch 40",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 465
+ },
+ {
+  "id": "cz-sluknov-maly-senov",
+  "name": "Sluknov Maly Senov",
+  "lat": 50.9872,
+  "lon": 14.4064,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 459
+ },
+ {
+  "id": "cz-strakonice-mirova",
+  "name": "Strakonice Mirova",
+  "lat": 49.2625,
+  "lon": 13.8975,
+  "country": "CZ",
+  "channels": [
+   "Regional 23 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 411
+ },
+ {
+  "id": "cz-strakonice-vodojem",
+  "name": "Strakonice Vodojem",
+  "lat": 49.2711,
+  "lon": 13.8883,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 460
+ },
+ {
+  "id": "cz-strani",
+  "name": "Strani",
+  "lat": 48.915,
+  "lon": 17.6822,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 553
+ },
+ {
+  "id": "cz-strasice",
+  "name": "Strasice",
+  "lat": 49.7344,
+  "lon": 13.7572,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 33"
+  ],
+  "polarization": "H",
+  "erpKw": 0.003,
+  "groundM": 495
+ },
+ {
+  "id": "cz-sumperk-haj",
+  "name": "Sumperk  Haj",
+  "lat": 49.9706,
+  "lon": 16.9339,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 0.251,
+  "groundM": 620
+ },
+ {
+  "id": "cz-susice",
+  "name": "Susice",
+  "lat": 49.235,
+  "lon": 13.48892,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 34",
+   "MUX 23 ch 31",
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 842
+ },
+ {
+  "id": "cz-susice-hradek",
+  "name": "Susice Hradek",
+  "lat": 49.2508,
+  "lon": 13.5164,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 576
+ },
+ {
+  "id": "cz-svetla-nad-sazavou",
+  "name": "Svetla nad Sazavou",
+  "lat": 49.6658,
+  "lon": 15.4192,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 405
+ },
+ {
+  "id": "cz-svitavy",
+  "name": "Svitavy",
+  "lat": 49.73928,
+  "lon": 16.5697,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 34",
+   "Regional 8 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 0.316,
+  "groundM": 630
+ },
+ {
+  "id": "cz-svitavy-hrebecov",
+  "name": "Svitavy Hrebecov",
+  "lat": 49.7533,
+  "lon": 16.5822,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 5.011,
+  "groundM": 623
+ },
+ {
+  "id": "cz-svitavy-ricni",
+  "name": "Svitavy Ricni",
+  "lat": 49.7642,
+  "lon": 16.4683,
+  "country": "CZ",
+  "channels": [
+   "Regional 5 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 436
+ },
+ {
+  "id": "cz-tabor-celkovice",
+  "name": "Tabor Celkovice",
+  "lat": 49.4067,
+  "lon": 14.6572,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 40",
+   "MUX 23 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.005,
+  "groundM": 420
+ },
+ {
+  "id": "cz-tabor-cihelna",
+  "name": "Tabor Cihelna",
+  "lat": 49.4128,
+  "lon": 14.6856,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 450
+ },
+ {
+  "id": "cz-tabor-palcat",
+  "name": "Tabor Palcat",
+  "lat": 49.4128,
+  "lon": 14.6669,
+  "country": "CZ",
+  "channels": [
+   "Regional 1 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 442
+ },
+ {
+  "id": "cz-tachov",
+  "name": "Tachov",
+  "lat": 49.7842,
+  "lon": 12.6475,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 0.05,
+  "groundM": 540
+ },
+ {
+  "id": "cz-tachov-jana-ziky",
+  "name": "Tachov Jana Ziky",
+  "lat": 49.7906,
+  "lon": 12.6406,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 512
+ },
+ {
+  "id": "cz-telc",
+  "name": "Telc",
+  "lat": 49.1803,
+  "lon": 15.4681,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 557
+ },
+ {
+  "id": "cz-teplice",
+  "name": "Teplice",
+  "lat": 50.6381,
+  "lon": 13.8347,
+  "country": "CZ",
+  "channels": [
+   "Regional 8 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 255
+ },
+ {
+  "id": "cz-teplice-nova-ves",
+  "name": "Teplice Nova Ves",
+  "lat": 50.62047,
+  "lon": 13.82037,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 21",
+   "Regional 9 ch 37",
+   "Regional 11 ch 27"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 378
+ },
+ {
+  "id": "cz-trebic",
+  "name": "Trebic",
+  "lat": 49.2242,
+  "lon": 15.8958,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 27"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 461
+ },
+ {
+  "id": "cz-trebic-mesto",
+  "name": "Trebic Mesto",
+  "lat": 49.21,
+  "lon": 15.8744,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 41",
+   "MUX 22 ch 28",
+   "MUX 23 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 0.005,
+  "groundM": 481
+ },
+ {
+  "id": "cz-trebic-vartemberk",
+  "name": "Trebic Vartemberk",
+  "lat": 49.2786,
+  "lon": 15.8483,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 5.011,
+  "groundM": 624
+ },
+ {
+  "id": "cz-trebon-seifertova",
+  "name": "Trebon Seifertova",
+  "lat": 49.0061,
+  "lon": 14.7656,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 434
+ },
+ {
+  "id": "cz-trest",
+  "name": "Trest",
+  "lat": 49.2903,
+  "lon": 15.4908,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 590
+ },
+ {
+  "id": "cz-trinec-lidicka",
+  "name": "Trinec Lidicka",
+  "lat": 49.6686,
+  "lon": 18.6783,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26"
+  ],
+  "polarization": "H",
+  "erpKw": 0.125,
+  "groundM": 325
+ },
+ {
+  "id": "cz-trinec-vrch",
+  "name": "Trinec Vrch",
+  "lat": 49.6283,
+  "lon": 18.6272,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 0.05,
+  "groundM": 941
+ },
+ {
+  "id": "cz-trutnov",
+  "name": "Trutnov",
+  "lat": 50.6525,
+  "lon": 15.7417,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 1299
+ },
+ {
+  "id": "cz-trutnov-lanovka",
+  "name": "Trutnov Lanovka",
+  "lat": 50.64843,
+  "lon": 15.75157,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 45",
+   "Regional 11 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 19.95,
+  "groundM": 1257
+ },
+ {
+  "id": "cz-trutnov-porici",
+  "name": "Trutnov Porici",
+  "lat": 50.5661,
+  "lon": 15.9475,
+  "country": "CZ",
+  "channels": [
+   "Regional 8 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 500
+ },
+ {
+  "id": "cz-trutnov-sibenicni-vrch",
+  "name": "Trutnov Sibenicni Vrch",
+  "lat": 50.5561,
+  "lon": 15.9069,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 0.151,
+  "groundM": 493
+ },
+ {
+  "id": "cz-tyn-nad-vltavou",
+  "name": "Tyn nad Vltavou",
+  "lat": 49.2333,
+  "lon": 14.4106,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 27",
+   "MUX 23 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 440
+ },
+ {
+  "id": "cz-uherske-hradiste-rovnina",
+  "name": "Uherske Hradiste Rovnina",
+  "lat": 49.0714,
+  "lon": 17.5131,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 336
+ },
+ {
+  "id": "cz-usti-nad-labem",
+  "name": "Usti nad Labem",
+  "lat": 50.6717,
+  "lon": 14.2289,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 33",
+   "MUX 22 ch 38",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 662
+ },
+ {
+  "id": "cz-usti-nad-labem-klise",
+  "name": "Usti nad Labem Klise",
+  "lat": 50.6756,
+  "lon": 14.0036,
+  "country": "CZ",
+  "channels": [
+   "Regional 8 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 0.501,
+  "groundM": 335
+ },
+ {
+  "id": "cz-usti-nad-labem-krusnohorska",
+  "name": "Usti nad Labem Krusnohorska",
+  "lat": 50.6767,
+  "lon": 14.0306,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 0.5,
+  "groundM": 285
+ },
+ {
+  "id": "cz-usti-nad-labem-kukla",
+  "name": "Usti nad Labem Kukla",
+  "lat": 50.6219,
+  "lon": 14.1256,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 667
+ },
+ {
+  "id": "cz-usti-nad-labem-ns",
+  "name": "Usti nad Labem Ns",
+  "lat": 50.6547,
+  "lon": 14.03805,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 47",
+   "Regional 11 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 230
+ },
+ {
+  "id": "cz-usti-nad-labem-vanov",
+  "name": "Usti nad Labem Vanov",
+  "lat": 50.6447,
+  "lon": 14.0375,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 33",
+   "MUX 22 ch 38",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 350
+ },
+ {
+  "id": "cz-usti-nad-orlici",
+  "name": "Usti nad Orlici",
+  "lat": 49.9756,
+  "lon": 16.3778,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 27",
+   "MUX 23 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 445
+ },
+ {
+  "id": "cz-usti-nad-orlici-s4",
+  "name": "Usti nad Orlici S4",
+  "lat": 49.9603,
+  "lon": 16.3739,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 560
+ },
+ {
+  "id": "cz-valasska-bystrice-ns",
+  "name": "Valasska Bystrice Ns",
+  "lat": 49.4092,
+  "lon": 18.0994,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 649
+ },
+ {
+  "id": "cz-valasske-klobouky",
+  "name": "Valasske Klobouky",
+  "lat": 49.1389,
+  "lon": 18.0561,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 22",
+   "MUX 23 ch 33"
+  ],
+  "polarization": "H",
+  "erpKw": 25.12,
+  "groundM": 701
+ },
+ {
+  "id": "cz-valasske-mezirici",
+  "name": "Valasske Mezirici",
+  "lat": 49.4919,
+  "lon": 18.2222,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 1119
+ },
+ {
+  "id": "cz-varnsdorf-mesto",
+  "name": "Varnsdorf Mesto",
+  "lat": 50.9042,
+  "lon": 14.6375,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 323
+ },
+ {
+  "id": "cz-vejprty",
+  "name": "Vejprty",
+  "lat": 50.4947,
+  "lon": 13.0378,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 27",
+   "MUX 22 ch 40",
+   "MUX 23 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 774
+ },
+ {
+  "id": "cz-velemin-milesovka",
+  "name": "Velemin Milesovka",
+  "lat": 50.5547,
+  "lon": 13.9314,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 44"
+  ],
+  "polarization": "H",
+  "erpKw": 7.943,
+  "groundM": 827
+ },
+ {
+  "id": "cz-velka-bites-mesto",
+  "name": "Velka Bites Mesto",
+  "lat": 49.2711,
+  "lon": 16.2247,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 540
+ },
+ {
+  "id": "cz-velke-karlovice",
+  "name": "Velke Karlovice",
+  "lat": 49.3514,
+  "lon": 18.2858,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 24",
+   "MUX 22 ch 34",
+   "MUX 23 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 680
+ },
+ {
+  "id": "cz-velke-mezirici",
+  "name": "Velke Mezirici",
+  "lat": 49.3594,
+  "lon": 16.0242,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 37",
+   "MUX 23 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 528
+ },
+ {
+  "id": "cz-velke-mezirici-oc",
+  "name": "Velke Mezirici Oc",
+  "lat": 49.3497,
+  "lon": 16.0014,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 491
+ },
+ {
+  "id": "cz-velky-senov",
+  "name": "Velky Senov",
+  "lat": 51.0061,
+  "lon": 14.3239,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 33",
+   "MUX 22 ch 25",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 502
+ },
+ {
+  "id": "cz-vimperk",
+  "name": "Vimperk",
+  "lat": 49.0719,
+  "lon": 13.8469,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 27",
+   "MUX 23 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 19.95,
+  "groundM": 895
+ },
+ {
+  "id": "cz-vimperk-vodafone",
+  "name": "Vimperk Vodafone",
+  "lat": 49.0528,
+  "lon": 13.7581,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 854
+ },
+ {
+  "id": "cz-volary",
+  "name": "Volary",
+  "lat": 48.8869,
+  "lon": 13.935,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 27",
+   "MUX 23 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 997
+ },
+ {
+  "id": "cz-volary-cetin",
+  "name": "Volary Cetin",
+  "lat": 48.88,
+  "lon": 13.9161,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 0.316,
+  "groundM": 962
+ },
+ {
+  "id": "cz-votice",
+  "name": "Votice",
+  "lat": 49.6025,
+  "lon": 14.6711,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 40",
+   "MUX 23 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 31.62,
+  "groundM": 713
+ },
+ {
+  "id": "cz-vrbno-pod-pradedem",
+  "name": "Vrbno pod Pradedem",
+  "lat": 50.1172,
+  "lon": 17.3772,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 572
+ },
+ {
+  "id": "cz-vrchlabi",
+  "name": "Vrchlabi",
+  "lat": 50.6181,
+  "lon": 15.6139,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 45"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 467
+ },
+ {
+  "id": "cz-vsetin",
+  "name": "Vsetin",
+  "lat": 49.3292,
+  "lon": 17.9922,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 34",
+   "MUX 23 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 445
+ },
+ {
+  "id": "cz-vsetin-lysa-hora",
+  "name": "Vsetin Lysa Hora",
+  "lat": 49.3247,
+  "lon": 18.0197,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 0.251,
+  "groundM": 575
+ },
+ {
+  "id": "cz-vyskov",
+  "name": "Vyskov",
+  "lat": 49.2703,
+  "lon": 17.0219,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 293
+ },
+ {
+  "id": "cz-zajecov",
+  "name": "Zajecov",
+  "lat": 49.7681,
+  "lon": 13.8328,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 30"
+  ],
+  "polarization": "H",
+  "erpKw": 0.003,
+  "groundM": 510
+ },
+ {
+  "id": "cz-zaly",
+  "name": "Zaly",
+  "lat": 50.6539,
+  "lon": 15.5936,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 32",
+   "MUX 22 ch 40",
+   "MUX 23 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 718
+ },
+ {
+  "id": "cz-zamberk",
+  "name": "Zamberk",
+  "lat": 50.0875,
+  "lon": 16.4569,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 37",
+   "MUX 23 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 0.015,
+  "groundM": 462
+ },
+ {
+  "id": "cz-zbiroh",
+  "name": "Zbiroh",
+  "lat": 49.8572,
+  "lon": 13.7683,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 24 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 502
+ },
+ {
+  "id": "cz-zdar-nad-sazavou",
+  "name": "Zdar nad Sazavou",
+  "lat": 49.5725,
+  "lon": 16.0442,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 741
+ },
+ {
+  "id": "cz-zdar-nad-sazavou-2",
+  "name": "Zdar nad Sazavou",
+  "lat": 49.5608,
+  "lon": 15.9419,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 584
+ },
+ {
+  "id": "cz-zdar-nad-sazavou-vodojem",
+  "name": "Zdar nad Sazavou Vodojem",
+  "lat": 49.5617,
+  "lon": 15.9589,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 628
+ },
+ {
+  "id": "cz-zdikov",
+  "name": "Zdikov",
+  "lat": 49.0864,
+  "lon": 13.6897,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 39",
+   "MUX 22 ch 27",
+   "MUX 23 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 765
+ },
+ {
+  "id": "cz-zelezna-ruda-rozvodi",
+  "name": "Zelezna Ruda Rozvodi",
+  "lat": 49.1744,
+  "lon": 13.1978,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 29",
+   "MUX 22 ch 47",
+   "MUX 23 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 1159
+ },
+ {
+  "id": "cz-zlate-hory",
+  "name": "Zlate Hory",
+  "lat": 50.2542,
+  "lon": 17.4294,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 28",
+   "MUX 23 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 872
+ },
+ {
+  "id": "cz-zlin",
+  "name": "Zlin",
+  "lat": 49.2083,
+  "lon": 17.6464,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 26",
+   "MUX 22 ch 22",
+   "MUX 23 ch 25",
+   "MUX 23 ch 33"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 457
+ },
+ {
+  "id": "cz-zlin-segment",
+  "name": "Zlin Segment",
+  "lat": 49.2369,
+  "lon": 17.6697,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 304
+ },
+ {
+  "id": "cz-zlin-teplarna",
+  "name": "Zlin Teplarna",
+  "lat": 49.2253,
+  "lon": 17.6517,
+  "country": "CZ",
+  "channels": [
+   "Regional 11 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 209
+ },
+ {
+  "id": "cz-znojmo-deblinek",
+  "name": "Znojmo Deblinek",
+  "lat": 48.8867,
+  "lon": 16.0997,
+  "country": "CZ",
+  "channels": [
+   "MUX 24 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 354
+ },
+ {
+  "id": "cz-zulova-ns",
+  "name": "Zulova Ns",
+  "lat": 50.3117,
+  "lon": 17.0983,
+  "country": "CZ",
+  "channels": [
+   "MUX 21 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 0.012,
+  "groundM": 379
+ }
+]

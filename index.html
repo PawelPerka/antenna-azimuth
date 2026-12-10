@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1d3557" />
+    <meta name="description" content="Find the direction and distance to TV transmitters near you." />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <title>TV Antenna Azimuth Finder</title>
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Antenna Azimuth</h1>
+      <div id="controls" class="controls"></div>
+      <button id="locate-btn" type="button" title="Use my location">📍 Locate me</button>
+    </header>
+    <main class="app-main">
+      <div class="map-wrap">
+        <div id="map"></div>
+        <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+        <section id="result" class="result" aria-label="Target" aria-live="polite" hidden></section>
+      </div>
+      <aside id="list" class="list" aria-label="Transmitters nearby"></aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

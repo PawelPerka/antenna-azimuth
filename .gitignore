@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.DS_Store
+test-results/
+playwright-report/
+
+# Local editor/assistant settings (machine-specific paths)
+.claude/
+
+# Raw regulator exports and permits: large, and not all are licensed for redistribution.
+# Only the processed public/data/*.json is published; data-src/README.md says how to fetch them.
+data-src/*
+!data-src/README.md

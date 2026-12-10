@@ -1,0 +1,651 @@
+[
+ {
+  "id": "sk-banska-bystrica",
+  "name": "Banská Bystrica",
+  "lat": 48.73806,
+  "lon": 19.13056,
+  "country": "SK",
+  "channels": [
+   "Local ch 44"
+  ],
+  "polarization": "V",
+  "erpKw": 1,
+  "groundM": 371,
+  "antennaM": 35
+ },
+ {
+  "id": "sk-banska-bystrica-laskomer",
+  "name": "Banská Bystrica Laskomer",
+  "lat": 48.75861,
+  "lon": 19.12139,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 47"
+  ],
+  "polarization": "V",
+  "erpKw": 25,
+  "groundM": 620,
+  "antennaM": 80
+ },
+ {
+  "id": "sk-banska-stiavnica-sitno",
+  "name": "Banská Štiavnica Sitno",
+  "lat": 48.40194,
+  "lon": 18.87611,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 28"
+  ],
+  "polarization": "V",
+  "erpKw": 27,
+  "groundM": 1002,
+  "antennaM": 60
+ },
+ {
+  "id": "sk-bardejov-stebnicka-magura",
+  "name": "Bardejov Stebnícka Magura",
+  "lat": 49.36028,
+  "lon": 21.24722,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 47"
+  ],
+  "polarization": "V",
+  "erpKw": 25,
+  "groundM": 854,
+  "antennaM": 71
+ },
+ {
+  "id": "sk-borsky-mikulas-dubnik",
+  "name": "Borský Mikuláš Dubník",
+  "lat": 48.59361,
+  "lon": 17.22611,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 39"
+  ],
+  "polarization": "V",
+  "erpKw": 33.9,
+  "groundM": 270,
+  "antennaM": 71
+ },
+ {
+  "id": "sk-bralova-skala",
+  "name": "Bralová skala",
+  "lat": 48.7625,
+  "lon": 18.81361,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 44"
+  ],
+  "polarization": "V",
+  "erpKw": 6.409,
+  "groundM": 808,
+  "antennaM": 35
+ },
+ {
+  "id": "sk-bratislava-vlcie-hrdlo",
+  "name": "Bratislava – Vlčie Hrdlo",
+  "lat": 48.10806,
+  "lon": 17.16556,
+  "country": "SK",
+  "channels": [
+   "Local ch 26",
+   "Local ch 32"
+  ],
+  "polarization": "V",
+  "erpKw": 3.5,
+  "groundM": 134,
+  "antennaM": 110
+ },
+ {
+  "id": "sk-bratislava-kamzik",
+  "name": "Bratislava Kamzík",
+  "lat": 48.1825,
+  "lon": 17.09472,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 39"
+  ],
+  "polarization": "V",
+  "erpKw": 50,
+  "groundM": 427,
+  "antennaM": 180
+ },
+ {
+  "id": "sk-brezno-skalka",
+  "name": "Brezno Skalka",
+  "lat": 48.82694,
+  "lon": 19.62333,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 47"
+  ],
+  "polarization": "V",
+  "erpKw": 5.8,
+  "groundM": 927,
+  "antennaM": 38
+ },
+ {
+  "id": "sk-detva-javor",
+  "name": "Detva Javor",
+  "lat": 48.48611,
+  "lon": 19.46167,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 32"
+  ],
+  "polarization": "V",
+  "erpKw": 2.728,
+  "groundM": 820,
+  "antennaM": 35
+ },
+ {
+  "id": "sk-hlohovec",
+  "name": "Hlohovec",
+  "lat": 48.42139,
+  "lon": 17.80139,
+  "country": "SK",
+  "channels": [
+   "Local ch 41"
+  ],
+  "polarization": "V",
+  "erpKw": 0.2,
+  "groundM": 212,
+  "antennaM": 10
+ },
+ {
+  "id": "sk-komarno",
+  "name": "Komárno",
+  "lat": 47.76444,
+  "lon": 18.11417,
+  "country": "SK",
+  "channels": [
+   "Local ch 43"
+  ],
+  "polarization": "V",
+  "erpKw": 0.6,
+  "groundM": 110,
+  "antennaM": 50
+ },
+ {
+  "id": "sk-kosice",
+  "name": "Košice",
+  "lat": 48.7225,
+  "lon": 21.23861,
+  "country": "SK",
+  "channels": [
+   "Local ch 32",
+   "Local ch 42"
+  ],
+  "polarization": "V",
+  "erpKw": 1,
+  "groundM": 243,
+  "antennaM": 85
+ },
+ {
+  "id": "sk-kosice-bankov",
+  "name": "Košice Bankov",
+  "lat": 48.7425,
+  "lon": 21.22528,
+  "country": "SK",
+  "channels": [
+   "Local ch 39",
+   "Local ch 41"
+  ],
+  "polarization": "V",
+  "erpKw": 1,
+  "groundM": 394,
+  "antennaM": 20
+ },
+ {
+  "id": "sk-kosice-dubnik",
+  "name": "Košice Dubník",
+  "lat": 48.92389,
+  "lon": 21.4625,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 23"
+  ],
+  "polarization": "V",
+  "erpKw": 17.8,
+  "groundM": 867,
+  "antennaM": 290
+ },
+ {
+  "id": "sk-kosice-heringes",
+  "name": "Košice Heringeš",
+  "lat": 48.71389,
+  "lon": 21.29111,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 23"
+  ],
+  "polarization": "V",
+  "erpKw": 25,
+  "groundM": 324,
+  "antennaM": 40
+ },
+ {
+  "id": "sk-levice",
+  "name": "Levice",
+  "lat": 48.2225,
+  "lon": 18.61417,
+  "country": "SK",
+  "channels": [
+   "Local ch 30"
+  ],
+  "polarization": "V",
+  "erpKw": 1,
+  "groundM": 179,
+  "antennaM": 30
+ },
+ {
+  "id": "sk-liptovsky-mikulas-haj-nicovo",
+  "name": "Liptovský Mikuláš Háj - Nicovô",
+  "lat": 49.08917,
+  "lon": 19.64167,
+  "country": "SK",
+  "channels": [
+   "Local ch 23"
+  ],
+  "polarization": "V",
+  "erpKw": 2,
+  "groundM": 745,
+  "antennaM": 30
+ },
+ {
+  "id": "sk-lucenec-blatny-vrch",
+  "name": "Lučenec Blatný vrch",
+  "lat": 48.26389,
+  "lon": 19.71972,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 32"
+  ],
+  "polarization": "V",
+  "erpKw": 26.4,
+  "groundM": 355,
+  "antennaM": 54
+ },
+ {
+  "id": "sk-michalovce",
+  "name": "Michalovce",
+  "lat": 48.75944,
+  "lon": 21.92917,
+  "country": "SK",
+  "channels": [
+   "Local ch 28",
+   "Local ch 32",
+   "Local ch 48"
+  ],
+  "polarization": "V",
+  "erpKw": 0.5,
+  "groundM": 114,
+  "antennaM": 51
+ },
+ {
+  "id": "sk-myjava",
+  "name": "Myjava",
+  "lat": 48.75306,
+  "lon": 17.57028,
+  "country": "SK",
+  "channels": [
+   "Local ch 32"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 344,
+  "antennaM": 35
+ },
+ {
+  "id": "sk-namestovo-magurka",
+  "name": "Námestovo Magurka",
+  "lat": 49.36917,
+  "lon": 19.49083,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 44"
+  ],
+  "polarization": "V",
+  "erpKw": 34,
+  "groundM": 1077,
+  "antennaM": 73
+ },
+ {
+  "id": "sk-nitra",
+  "name": "Nitra",
+  "lat": 48.30417,
+  "lon": 18.0475,
+  "country": "SK",
+  "channels": [
+   "Local ch 40"
+  ],
+  "polarization": "V",
+  "erpKw": 1,
+  "groundM": 220,
+  "antennaM": 30
+ },
+ {
+  "id": "sk-nitra-zobor",
+  "name": "Nitra Zobor",
+  "lat": 48.34306,
+  "lon": 18.105,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 28"
+  ],
+  "polarization": "V",
+  "erpKw": 48,
+  "groundM": 546,
+  "antennaM": 61
+ },
+ {
+  "id": "sk-nove-mesto-nad-vahom-velka-javorina",
+  "name": "Nové Mesto nad Váhom Veľká Javorina",
+  "lat": 48.85861,
+  "lon": 17.67833,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 39"
+  ],
+  "polarization": "V",
+  "erpKw": 25,
+  "groundM": 946,
+  "antennaM": 95
+ },
+ {
+  "id": "sk-nove-zamky",
+  "name": "Nové Zámky",
+  "lat": 47.98583,
+  "lon": 18.15056,
+  "country": "SK",
+  "channels": [
+   "Local ch 47"
+  ],
+  "polarization": "V",
+  "erpKw": 2,
+  "groundM": 115,
+  "antennaM": 45
+ },
+ {
+  "id": "sk-poprad-hranovnica",
+  "name": "Poprad Hranovnica",
+  "lat": 49.01028,
+  "lon": 20.30806,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 41"
+  ],
+  "polarization": "V",
+  "erpKw": 15.85,
+  "groundM": 864,
+  "antennaM": 44
+ },
+ {
+  "id": "sk-poprad-kralova-hola",
+  "name": "Poprad Kráľova hoľa",
+  "lat": 48.88278,
+  "lon": 20.14,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 47"
+  ],
+  "polarization": "V",
+  "erpKw": 5,
+  "groundM": 1935,
+  "antennaM": 120
+ },
+ {
+  "id": "sk-poprad-zamcisko",
+  "name": "Poprad Zámčisko",
+  "lat": 49.01139,
+  "lon": 20.28889,
+  "country": "SK",
+  "channels": [
+   "Local ch 44"
+  ],
+  "polarization": "V",
+  "erpKw": 0.5,
+  "groundM": 903,
+  "antennaM": 20
+ },
+ {
+  "id": "sk-povazska-bystrica",
+  "name": "Považská Bystrica",
+  "lat": 49.10806,
+  "lon": 18.44639,
+  "country": "SK",
+  "channels": [
+   "Local ch 40"
+  ],
+  "polarization": "V",
+  "erpKw": 0.5,
+  "groundM": 370,
+  "antennaM": 35
+ },
+ {
+  "id": "sk-roznava-dievcenska-skala",
+  "name": "Rožňava Dievčenská skala",
+  "lat": 48.61778,
+  "lon": 20.54528,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 47"
+  ],
+  "polarization": "V",
+  "erpKw": 20,
+  "groundM": 643,
+  "antennaM": 56
+ },
+ {
+  "id": "sk-ruzomberok-ulozisko",
+  "name": "Ružomberok Úložisko",
+  "lat": 49.10417,
+  "lon": 19.47,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 44"
+  ],
+  "polarization": "V",
+  "erpKw": 41,
+  "groundM": 729,
+  "antennaM": 62
+ },
+ {
+  "id": "sk-senica",
+  "name": "Senica",
+  "lat": 48.67778,
+  "lon": 17.3625,
+  "country": "SK",
+  "channels": [
+   "Local ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 2.5,
+  "groundM": 205,
+  "antennaM": 30
+ },
+ {
+  "id": "sk-snina-magurica",
+  "name": "Snina Magurica",
+  "lat": 48.99167,
+  "lon": 22.19583,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 23"
+  ],
+  "polarization": "V",
+  "erpKw": 25,
+  "groundM": 456,
+  "antennaM": 98
+ },
+ {
+  "id": "sk-spisska-nova-ves",
+  "name": "Spišská Nová Ves",
+  "lat": 48.9475,
+  "lon": 20.56139,
+  "country": "SK",
+  "channels": [
+   "Local ch 32"
+  ],
+  "polarization": "H",
+  "erpKw": 0.17,
+  "groundM": 459,
+  "antennaM": 40
+ },
+ {
+  "id": "sk-stara-lubovna-kotnik",
+  "name": "Stará Ľubovňa Kotník",
+  "lat": 49.26583,
+  "lon": 20.60944,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 41"
+  ],
+  "polarization": "V",
+  "erpKw": 23.37,
+  "groundM": 874,
+  "antennaM": 72
+ },
+ {
+  "id": "sk-stropkov-bana",
+  "name": "Stropkov Baňa",
+  "lat": 49.21444,
+  "lon": 21.59556,
+  "country": "SK",
+  "channels": [
+   "Local ch 28"
+  ],
+  "polarization": "V",
+  "erpKw": 1,
+  "groundM": 509,
+  "antennaM": 40
+ },
+ {
+  "id": "sk-trencin-nad-oborou",
+  "name": "Trenčín Nad oborou",
+  "lat": 48.99194,
+  "lon": 18.03139,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 39"
+  ],
+  "polarization": "V",
+  "erpKw": 50,
+  "groundM": 645,
+  "antennaM": 80
+ },
+ {
+  "id": "sk-tvp-cadca-i",
+  "name": "TVP Čadca I.",
+  "lat": 49.41028,
+  "lon": 18.76583,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 47"
+  ],
+  "polarization": "V",
+  "erpKw": 9,
+  "groundM": 806,
+  "antennaM": 44
+ },
+ {
+  "id": "sk-tvp-drietoma",
+  "name": "TVP Drietoma",
+  "lat": 48.88639,
+  "lon": 17.97444,
+  "country": "SK",
+  "channels": [
+   "Local ch 40"
+  ],
+  "polarization": "V",
+  "erpKw": 1,
+  "groundM": 309,
+  "antennaM": 20
+ },
+ {
+  "id": "sk-tvp-hodrusa-hamre",
+  "name": "TVP Hodruša - Hámre",
+  "lat": 48.46667,
+  "lon": 18.73833,
+  "country": "SK",
+  "channels": [
+   "Local ch 41"
+  ],
+  "polarization": "V",
+  "erpKw": 0.5,
+  "groundM": 455,
+  "antennaM": 30
+ },
+ {
+  "id": "sk-tvp-kralovsky-chlmec",
+  "name": "TVP Kráľovský Chlmec",
+  "lat": 48.41833,
+  "lon": 21.96139,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 23"
+  ],
+  "polarization": "V",
+  "erpKw": 10,
+  "groundM": 257,
+  "antennaM": 32
+ },
+ {
+  "id": "sk-tvp-povazska-bystrica",
+  "name": "TVP Považská Bystrica",
+  "lat": 49.12472,
+  "lon": 18.40111,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 47"
+  ],
+  "polarization": "V",
+  "erpKw": 7.8,
+  "groundM": 478,
+  "antennaM": 31
+ },
+ {
+  "id": "sk-tvp-presov",
+  "name": "TVP Prešov",
+  "lat": 49.01222,
+  "lon": 21.2425,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 23"
+  ],
+  "polarization": "V",
+  "erpKw": 5,
+  "groundM": 310,
+  "antennaM": 31
+ },
+ {
+  "id": "sk-uhrovec-ostry-vrch",
+  "name": "Uhrovec Ostrý vrch",
+  "lat": 48.72306,
+  "lon": 18.34917,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 39"
+  ],
+  "polarization": "V",
+  "erpKw": 6.1,
+  "groundM": 450,
+  "antennaM": 29
+ },
+ {
+  "id": "sk-zilina-krizava",
+  "name": "Žilina Krížava",
+  "lat": 49.09583,
+  "lon": 18.81917,
+  "country": "SK",
+  "channels": [
+   "MUX-1 ch 47"
+  ],
+  "polarization": "V",
+  "erpKw": 10,
+  "groundM": 1452,
+  "antennaM": 105
+ }
+]

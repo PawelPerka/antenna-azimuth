@@ -1,0 +1,4132 @@
+[
+ {
+  "id": "pl-baligrod-g-kiczera",
+  "name": "Baligród g. Kiczera",
+  "lat": 49.33444,
+  "lon": 22.29917,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.018,
+  "groundM": 595,
+  "antennaM": 23
+ },
+ {
+  "id": "pl-bardo-slaskie-wzg-rozancowe",
+  "name": "Bardo Śląskie wzg. Różańcowe",
+  "lat": 50.51139,
+  "lon": 16.74861,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.011,
+  "groundM": 372,
+  "antennaM": 28
+ },
+ {
+  "id": "pl-bialogard-slawoborze",
+  "name": "Białogard Sławoborze",
+  "lat": 53.88477,
+  "lon": 15.68306,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 37",
+   "MUX-2 ch 47",
+   "MUX-3 ch 38",
+   "MUX-4 ch 28",
+   "MUX-6 ch 21",
+   "MUX-8 ch 7"
+  ],
+  "polarization": "H",
+  "erpKw": 50.12,
+  "groundM": 75,
+  "antennaM": 200
+ },
+ {
+  "id": "pl-bialystok-krynice",
+  "name": "Białystok Krynice",
+  "lat": 53.23139,
+  "lon": 23.02667,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 22",
+   "MUX-3 ch 35",
+   "MUX-4 ch 32",
+   "MUX-6 ch 38",
+   "MUX-8 ch 8"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 185,
+  "antennaM": 313
+ },
+ {
+  "id": "pl-bircza-g-kamienna",
+  "name": "Bircza g. Kamienna",
+  "lat": 49.68667,
+  "lon": 22.48056,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.011,
+  "groundM": 320,
+  "antennaM": 35
+ },
+ {
+  "id": "pl-bogatynia-g-wysoka",
+  "name": "Bogatynia g. Wysoka",
+  "lat": 50.87694,
+  "lon": 14.99028,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24",
+   "MUX-8 ch 6"
+  ],
+  "polarization": "H",
+  "erpKw": 0.2,
+  "groundM": 426,
+  "antennaM": 68
+ },
+ {
+  "id": "pl-bolewice",
+  "name": "Bolewice",
+  "lat": 52.39972,
+  "lon": 16.14083,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 13,
+  "groundM": 106,
+  "antennaM": 96
+ },
+ {
+  "id": "pl-brenna-wzgorze-janty",
+  "name": "Brenna Wzgórze Janty",
+  "lat": 49.72778,
+  "lon": 18.92861,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.0151,
+  "groundM": 600,
+  "antennaM": 35
+ },
+ {
+  "id": "pl-busko-zdroj",
+  "name": "Busko Zdrój",
+  "lat": 50.46833,
+  "lon": 20.72,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 8,
+  "groundM": 258,
+  "antennaM": 42
+ },
+ {
+  "id": "pl-bydgoszcz-trzeciewiec",
+  "name": "Bydgoszcz Trzeciewiec",
+  "lat": 53.26667,
+  "lon": 18.17389,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 32",
+   "MUX-3 ch 36",
+   "MUX-4 ch 34",
+   "MUX-6 ch 41",
+   "MUX-8 ch 8"
+  ],
+  "polarization": "H",
+  "erpKw": 130,
+  "groundM": 96,
+  "antennaM": 307
+ },
+ {
+  "id": "pl-bydgoszcz-ul-chodkiewicza",
+  "name": "Bydgoszcz ul. Chodkiewicza",
+  "lat": 53.13257,
+  "lon": 18.02889,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 32",
+   "MUX-3 ch 36",
+   "MUX-6 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 6,
+  "groundM": 50,
+  "antennaM": 83
+ },
+ {
+  "id": "pl-cegielnia-markowicze",
+  "name": "Cegielnia Markowicze",
+  "lat": 50.47278,
+  "lon": 22.73861,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 5,
+  "groundM": 225,
+  "antennaM": 85
+ },
+ {
+  "id": "pl-celiny-szlacheckie",
+  "name": "Celiny Szlacheckie",
+  "lat": 51.91056,
+  "lon": 22.20167,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 33"
+  ],
+  "polarization": "H",
+  "erpKw": 11.5,
+  "groundM": 166,
+  "antennaM": 94
+ },
+ {
+  "id": "pl-choczewo-zelazno",
+  "name": "Choczewo Żelazno",
+  "lat": 54.72167,
+  "lon": 17.86056,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.03,
+  "groundM": 20,
+  "antennaM": 52
+ },
+ {
+  "id": "pl-chodziez-ul-strzelecka",
+  "name": "Chodzież ul. Strzelecka",
+  "lat": 52.98528,
+  "lon": 16.90917,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.0191,
+  "groundM": 85,
+  "antennaM": 35
+ },
+ {
+  "id": "pl-chruszczewka",
+  "name": "Chruszczewka",
+  "lat": 52.54611,
+  "lon": 22.09833,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 39",
+   "MUX-3 ch 31",
+   "MUX-6 ch 36",
+   "MUX-8 ch 9"
+  ],
+  "erpKw": 10,
+  "groundM": 150,
+  "antennaM": 94
+ },
+ {
+  "id": "pl-ciechanow-ul-monte-cassino",
+  "name": "Ciechanów ul. Monte Cassino",
+  "lat": 52.87194,
+  "lon": 20.58,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 44",
+   "MUX-3 ch 42",
+   "MUX-6 ch 25",
+   "MUX-8 ch 12"
+  ],
+  "erpKw": 19.95,
+  "groundM": 150,
+  "antennaM": 102
+ },
+ {
+  "id": "pl-cieszanow",
+  "name": "Cieszanów",
+  "lat": 50.25611,
+  "lon": 23.14028,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 26"
+  ],
+  "polarization": "H",
+  "erpKw": 5,
+  "groundM": 231,
+  "antennaM": 44
+ },
+ {
+  "id": "pl-cieszyn-ul-mickiewicza",
+  "name": "Cieszyn ul. Mickiewicza",
+  "lat": 49.73861,
+  "lon": 18.63861,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41",
+   "MUX-8 ch 6"
+  ],
+  "polarization": "H",
+  "erpKw": 0.04,
+  "groundM": 349,
+  "antennaM": 68
+ },
+ {
+  "id": "pl-cisna-g-potoczyszcze",
+  "name": "Cisna g. Potoczyszcze",
+  "lat": 49.215,
+  "lon": 22.34583,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.013,
+  "groundM": 690,
+  "antennaM": 46
+ },
+ {
+  "id": "pl-czarna",
+  "name": "Czarna",
+  "lat": 49.31528,
+  "lon": 22.68639,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 610,
+  "antennaM": 35
+ },
+ {
+  "id": "pl-czeremcha-wies",
+  "name": "Czeremcha-Wieś",
+  "lat": 52.53528,
+  "lon": 23.32944,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 7.5,
+  "groundM": 180,
+  "antennaM": 45
+ },
+ {
+  "id": "pl-czestochowa",
+  "name": "Częstochowa",
+  "lat": 50.83944,
+  "lon": 19.11556,
+  "country": "PL",
+  "channels": [
+   "Local 3 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 2.2,
+  "groundM": 283,
+  "antennaM": 82
+ },
+ {
+  "id": "pl-czestochowa-bleszno",
+  "name": "Częstochowa Błeszno",
+  "lat": 50.77306,
+  "lon": 19.14583,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 29",
+   "MUX-2 ch 32",
+   "MUX-3 ch 41",
+   "MUX-6 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 3,
+  "groundM": 298,
+  "antennaM": 70
+ },
+ {
+  "id": "pl-czestochowa-wreczyca-wielka",
+  "name": "Częstochowa Wręczyca Wielka",
+  "lat": 50.84694,
+  "lon": 18.86333,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 29",
+   "MUX-2 ch 32",
+   "MUX-3 ch 41",
+   "MUX-4 ch 38",
+   "MUX-6 ch 39",
+   "MUX-8 ch 9"
+  ],
+  "erpKw": 100,
+  "groundM": 270,
+  "antennaM": 313
+ },
+ {
+  "id": "pl-czluchow-ul-szkolna",
+  "name": "Człuchów ul. Szkolna",
+  "lat": 53.67111,
+  "lon": 17.35778,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22",
+   "MUX-8 ch 8"
+  ],
+  "polarization": "H",
+  "erpKw": 20,
+  "groundM": 165,
+  "antennaM": 78
+ },
+ {
+  "id": "pl-czyze",
+  "name": "Czyże",
+  "lat": 52.7625,
+  "lon": 23.40319,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 35",
+   "MUX-8 ch 8"
+  ],
+  "erpKw": 18,
+  "groundM": 187,
+  "antennaM": 84
+ },
+ {
+  "id": "pl-deblin-ryki",
+  "name": "Dęblin Ryki",
+  "lat": 51.62278,
+  "lon": 21.96889,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 22",
+   "MUX-2 ch 44",
+   "MUX-3 ch 27",
+   "MUX-3 ch 33",
+   "MUX-4 ch 32",
+   "MUX-6 ch 24",
+   "MUX-8 ch 7"
+  ],
+  "erpKw": 25,
+  "groundM": 160,
+  "antennaM": 202
+ },
+ {
+  "id": "pl-dobiegniew",
+  "name": "Dobiegniew",
+  "lat": 52.9675,
+  "lon": 15.74222,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 32"
+  ],
+  "polarization": "H",
+  "erpKw": 8,
+  "groundM": 65,
+  "antennaM": 63
+ },
+ {
+  "id": "pl-dobra-g-nad-kiwajami",
+  "name": "Dobra g. Nad Kiwajami",
+  "lat": 49.70306,
+  "lon": 20.24556,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.012,
+  "groundM": 537,
+  "antennaM": 34
+ },
+ {
+  "id": "pl-dobromierz",
+  "name": "Dobromierz",
+  "lat": 50.99972,
+  "lon": 19.925,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 44",
+   "MUX-3 ch 47",
+   "MUX-6 ch 28",
+   "MUX-8 ch 9"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 310,
+  "antennaM": 91
+ },
+ {
+  "id": "pl-dobryn-duzy",
+  "name": "Dobryń Duży",
+  "lat": 52.06278,
+  "lon": 23.48528,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 33"
+  ],
+  "polarization": "H",
+  "erpKw": 2,
+  "groundM": 156,
+  "antennaM": 43
+ },
+ {
+  "id": "pl-droltowice",
+  "name": "Drołtowice",
+  "lat": 51.33361,
+  "lon": 17.57639,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 2.6,
+  "groundM": 201,
+  "antennaM": 79
+ },
+ {
+  "id": "pl-dubica-dolna",
+  "name": "Dubica Dolna",
+  "lat": 51.80306,
+  "lon": 23.16333,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 33"
+  ],
+  "polarization": "H",
+  "erpKw": 15,
+  "groundM": 152,
+  "antennaM": 80
+ },
+ {
+  "id": "pl-dukla-teodorowka",
+  "name": "Dukla Teodorówka",
+  "lat": 49.57222,
+  "lon": 21.65,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.02,
+  "groundM": 533,
+  "antennaM": 40
+ },
+ {
+  "id": "pl-duszniki-zdroj-podgorze",
+  "name": "Duszniki Zdrój Podgórze",
+  "lat": 50.37083,
+  "lon": 16.36583,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.026,
+  "groundM": 848,
+  "antennaM": 14
+ },
+ {
+  "id": "pl-dynow-g-winnica",
+  "name": "Dynów g. Winnica",
+  "lat": 49.81833,
+  "lon": 22.25667,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.031,
+  "groundM": 294,
+  "antennaM": 28
+ },
+ {
+  "id": "pl-dzialoszyn-centrum-meteo",
+  "name": "Działoszyn Centrum Meteo",
+  "lat": 50.97167,
+  "lon": 14.94083,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.011,
+  "groundM": 360,
+  "antennaM": 35
+ },
+ {
+  "id": "pl-elblag-jagodnik",
+  "name": "Elbląg Jagodnik",
+  "lat": 54.20667,
+  "lon": 19.49361,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 26",
+   "MUX-2 ch 44",
+   "MUX-3 ch 29",
+   "MUX-4 ch 21",
+   "MUX-6 ch 27",
+   "MUX-8 ch 6"
+  ],
+  "polarization": "H",
+  "erpKw": 12,
+  "groundM": 154,
+  "antennaM": 108
+ },
+ {
+  "id": "pl-gdansk-chwaszczyno",
+  "name": "Gdańsk Chwaszczyno",
+  "lat": 54.45278,
+  "lon": 18.43583,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 37",
+   "MUX-2 ch 44",
+   "MUX-3 ch 22",
+   "MUX-4 ch 25",
+   "MUX-6 ch 39",
+   "MUX-8 ch 6"
+  ],
+  "erpKw": 100,
+  "groundM": 185,
+  "antennaM": 306
+ },
+ {
+  "id": "pl-gdansk-jaskowa-kopa",
+  "name": "Gdańsk Jaśkowa Kopa",
+  "lat": 54.36667,
+  "lon": 18.60194,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 37",
+   "MUX-2 ch 44",
+   "MUX-3 ch 22",
+   "MUX-6 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 3.5,
+  "groundM": 77,
+  "antennaM": 98
+ },
+ {
+  "id": "pl-gdansk-wejherowo",
+  "name": "Gdańsk Wejherowo",
+  "lat": 54.60972,
+  "lon": 18.25694,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.02,
+  "groundM": 20,
+  "antennaM": 45
+ },
+ {
+  "id": "pl-gdynia-oksywie",
+  "name": "Gdynia Oksywie",
+  "lat": 54.545,
+  "lon": 18.53583,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22",
+   "MUX-6 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 8,
+  "groundM": 28,
+  "antennaM": 68
+ },
+ {
+  "id": "pl-gizycko-milki",
+  "name": "Giżycko Miłki",
+  "lat": 53.93806,
+  "lon": 21.84528,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 26",
+   "MUX-2 ch 22",
+   "MUX-3 ch 48",
+   "MUX-4 ch 24",
+   "MUX-6 ch 36",
+   "MUX-8 ch 7"
+  ],
+  "erpKw": 100,
+  "groundM": 159,
+  "antennaM": 316
+ },
+ {
+  "id": "pl-globikowa",
+  "name": "Głobikowa",
+  "lat": 49.96389,
+  "lon": 21.46222,
+  "country": "PL",
+  "channels": [
+   "MUX-8 ch 6"
+  ],
+  "polarization": "V",
+  "erpKw": 1,
+  "groundM": 453,
+  "antennaM": 47
+ },
+ {
+  "id": "pl-glogow-jakubow",
+  "name": "Głogów Jakubów",
+  "lat": 51.59704,
+  "lon": 16.00556,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24",
+   "MUX-8 ch 8",
+   "Local 7 ch 43"
+  ],
+  "erpKw": 5,
+  "groundM": 211,
+  "antennaM": 73
+ },
+ {
+  "id": "pl-gluszyca-kosciol",
+  "name": "Głuszyca Kościół",
+  "lat": 50.68417,
+  "lon": 16.38056,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.011,
+  "groundM": 517,
+  "antennaM": 34
+ },
+ {
+  "id": "pl-gniezno-chojna",
+  "name": "Gniezno Chojna",
+  "lat": 53.01306,
+  "lon": 17.29028,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 44",
+   "MUX-3 ch 31",
+   "MUX-4 ch 42",
+   "MUX-6 ch 24",
+   "MUX-8 ch 9"
+  ],
+  "erpKw": 40,
+  "groundM": 129,
+  "antennaM": 120
+ },
+ {
+  "id": "pl-gniezno-debowiec",
+  "name": "Gniezno Dębowiec",
+  "lat": 52.58389,
+  "lon": 17.67694,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 45",
+   "MUX-3 ch 27",
+   "MUX-6 ch 48"
+  ],
+  "polarization": "H",
+  "erpKw": 40,
+  "groundM": 105,
+  "antennaM": 95
+ },
+ {
+  "id": "pl-gorlice-maslana-gora",
+  "name": "Gorlice Maślana Góra",
+  "lat": 49.64333,
+  "lon": 21.05861,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 36",
+   "MUX-3 ch 34",
+   "MUX-6 ch 45",
+   "MUX-8 ch 7"
+  ],
+  "polarization": "H",
+  "erpKw": 4.5,
+  "groundM": 751,
+  "antennaM": 57
+ },
+ {
+  "id": "pl-gorzow-wielkopolski-ul-podmie",
+  "name": "Gorzów Wielkopolski ul. Podmie",
+  "lat": 52.7375,
+  "lon": 15.25889,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 38",
+   "MUX-2 ch 45",
+   "MUX-3 ch 32",
+   "MUX-6 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 8,
+  "groundM": 65,
+  "antennaM": 102
+ },
+ {
+  "id": "pl-gromnik",
+  "name": "Gromnik",
+  "lat": 49.82333,
+  "lon": 20.93833,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.02,
+  "groundM": 380,
+  "antennaM": 54
+ },
+ {
+  "id": "pl-grudziadz-ul-nad-torem",
+  "name": "Grudziądz ul. Nad Torem",
+  "lat": 53.47194,
+  "lon": 18.74583,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 0.055,
+  "groundM": 25,
+  "antennaM": 46
+ },
+ {
+  "id": "pl-grybow-g-kamienna",
+  "name": "Grybów g. Kamienna",
+  "lat": 49.61111,
+  "lon": 20.97167,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.023,
+  "groundM": 535,
+  "antennaM": 33
+ },
+ {
+  "id": "pl-gryfice-ul-trzyglowska",
+  "name": "Gryfice ul. Trzygłowska",
+  "lat": 53.90389,
+  "lon": 15.19056,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 28,
+  "antennaM": 38
+ },
+ {
+  "id": "pl-grzywacz",
+  "name": "Grzywacz",
+  "lat": 53.95222,
+  "lon": 14.50056,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 37",
+   "MUX-2 ch 34",
+   "MUX-3 ch 48",
+   "MUX-6 ch 21",
+   "MUX-8 ch 6"
+  ],
+  "polarization": "H",
+  "erpKw": 4,
+  "groundM": 110,
+  "antennaM": 92
+ },
+ {
+  "id": "pl-gubin",
+  "name": "Gubin",
+  "lat": 51.95972,
+  "lon": 14.74167,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 32"
+  ],
+  "polarization": "H",
+  "erpKw": 0.5,
+  "groundM": 120,
+  "antennaM": 52
+ },
+ {
+  "id": "pl-hoczew-g-czekaj",
+  "name": "Hoczew g. Czekaj",
+  "lat": 49.44139,
+  "lon": 22.2875,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.018,
+  "groundM": 510,
+  "antennaM": 36
+ },
+ {
+  "id": "pl-hrubieszow",
+  "name": "Hrubieszów",
+  "lat": 50.81667,
+  "lon": 23.77833,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 8,
+  "groundM": 228,
+  "antennaM": 52
+ },
+ {
+  "id": "pl-ilawa-kisielice",
+  "name": "Iława Kisielice",
+  "lat": 53.61378,
+  "lon": 19.21861,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 38",
+   "MUX-3 ch 22",
+   "MUX-3 ch 23",
+   "MUX-3 ch 36",
+   "MUX-4 ch 46",
+   "MUX-6 ch 27",
+   "MUX-8 ch 8"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 105,
+  "antennaM": 310
+ },
+ {
+  "id": "pl-istebna-g-zloty-gron",
+  "name": "Istebna g. Złoty Groń",
+  "lat": 49.56667,
+  "lon": 18.90111,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.037,
+  "groundM": 688,
+  "antennaM": 37
+ },
+ {
+  "id": "pl-iwonicz-zdroj",
+  "name": "Iwonicz Zdrój",
+  "lat": 49.56111,
+  "lon": 21.785,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.017,
+  "groundM": 435,
+  "antennaM": 39
+ },
+ {
+  "id": "pl-jablonka-g-oskwarkowa",
+  "name": "Jabłonka g. Oskwarkowa",
+  "lat": 49.48722,
+  "lon": 19.7125,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 698,
+  "antennaM": 28
+ },
+ {
+  "id": "pl-jastrzebiec",
+  "name": "Jastrzębiec",
+  "lat": 53.09861,
+  "lon": 20.72306,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 5,
+  "groundM": 156,
+  "antennaM": 84
+ },
+ {
+  "id": "pl-jedlina-zdroj-g-kawiniec",
+  "name": "Jedlina Zdrój g. Kawiniec",
+  "lat": 50.7175,
+  "lon": 16.35556,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 485,
+  "antennaM": 43
+ },
+ {
+  "id": "pl-jelenia-gora-sniezne-kotly",
+  "name": "Jelenia Góra Śnieżne Kotły",
+  "lat": 50.77889,
+  "lon": 15.55718,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 47",
+   "MUX-3 ch 24",
+   "MUX-4 ch 22",
+   "MUX-6 ch 37",
+   "MUX-8 ch 6"
+  ],
+  "erpKw": 100,
+  "groundM": 1500,
+  "antennaM": 22
+ },
+ {
+  "id": "pl-jelesnia-gora-krzyzowa",
+  "name": "Jeleśnia Góra Krzyżowa",
+  "lat": 49.61028,
+  "lon": 19.315,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.013,
+  "groundM": 648,
+  "antennaM": 28
+ },
+ {
+  "id": "pl-jedrzejow-skroniow",
+  "name": "Jędrzejów Skroniów",
+  "lat": 50.63833,
+  "lon": 20.25694,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 7,
+  "groundM": 273,
+  "antennaM": 85
+ },
+ {
+  "id": "pl-kalisz-chelmce",
+  "name": "Kalisz Chełmce",
+  "lat": 51.70117,
+  "lon": 18.16722,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 44",
+   "MUX-2 ch 32",
+   "MUX-3 ch 31",
+   "MUX-6 ch 37",
+   "MUX-8 ch 7"
+  ],
+  "erpKw": 5,
+  "groundM": 180,
+  "antennaM": 78
+ },
+ {
+  "id": "pl-kalisz-mikstat",
+  "name": "Kalisz Mikstat",
+  "lat": 51.53222,
+  "lon": 17.99417,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 44",
+   "MUX-2 ch 32",
+   "MUX-3 ch 31",
+   "MUX-4 ch 38",
+   "MUX-6 ch 37"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 219,
+  "antennaM": 263
+ },
+ {
+  "id": "pl-kalnica-g-wideta",
+  "name": "Kalnica g. Wideta",
+  "lat": 49.16333,
+  "lon": 22.415,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.012,
+  "groundM": 750,
+  "antennaM": 40
+ },
+ {
+  "id": "pl-kamienna-gora-g-koscielna",
+  "name": "Kamienna Góra g. Kościelna",
+  "lat": 50.77722,
+  "lon": 16.03194,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.0129,
+  "groundM": 500,
+  "antennaM": 36
+ },
+ {
+  "id": "pl-kamiensk-zwalowisko",
+  "name": "Kamieńsk Zwałowisko",
+  "lat": 51.2056,
+  "lon": 19.43509,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 46",
+   "MUX-2 ch 45",
+   "MUX-3 ch 26",
+   "MUX-6 ch 24",
+   "MUX-8 ch 9",
+   "Local 3 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 15,
+  "groundM": 386,
+  "antennaM": 75
+ },
+ {
+  "id": "pl-kamionka",
+  "name": "Kamionka",
+  "lat": 51.17444,
+  "lon": 18.60194,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 26"
+  ],
+  "polarization": "H",
+  "erpKw": 5,
+  "groundM": 236,
+  "antennaM": 93
+ },
+ {
+  "id": "pl-kamionka-wlk-g-dybowka",
+  "name": "Kamionka Wlk. g. Dybówka",
+  "lat": 49.58472,
+  "lon": 20.78139,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.013,
+  "groundM": 525,
+  "antennaM": 37
+ },
+ {
+  "id": "pl-karpacz-gorny-ul-spokojna",
+  "name": "Karpacz Górny ul. Spokojna",
+  "lat": 50.78056,
+  "lon": 15.7225,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.014,
+  "groundM": 850,
+  "antennaM": 29
+ },
+ {
+  "id": "pl-katowice-bytkow",
+  "name": "Katowice Bytków",
+  "lat": 50.29556,
+  "lon": 19.00528,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 23",
+   "MUX-3 ch 41",
+   "MUX-6 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 315,
+  "antennaM": 103
+ },
+ {
+  "id": "pl-katowice-kosztowy",
+  "name": "Katowice Kosztowy",
+  "lat": 50.18806,
+  "lon": 19.11667,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 23",
+   "MUX-3 ch 22",
+   "MUX-3 ch 41",
+   "MUX-4 ch 21",
+   "MUX-6 ch 24",
+   "MUX-8 ch 6"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 306,
+  "antennaM": 350
+ },
+ {
+  "id": "pl-katowice-rybnik",
+  "name": "Katowice Rybnik",
+  "lat": 50.13403,
+  "lon": 18.52236,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41",
+   "Local 2 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 225,
+  "antennaM": 258
+ },
+ {
+  "id": "pl-kazimierz-dolny-gory-i",
+  "name": "Kazimierz Dolny Góry I",
+  "lat": 51.32556,
+  "lon": 21.96833,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 4,
+  "groundM": 208,
+  "antennaM": 75
+ },
+ {
+  "id": "pl-ketrzyn-ul-lokietka",
+  "name": "Kętrzyn ul. Łokietka",
+  "lat": 54.09139,
+  "lon": 21.38028,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 117,
+  "antennaM": 25
+ },
+ {
+  "id": "pl-kielce-ec",
+  "name": "Kielce EC",
+  "lat": 50.8975,
+  "lon": 20.61639,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 44",
+   "MUX-3 ch 47",
+   "MUX-6 ch 28"
+  ],
+  "polarization": "H",
+  "erpKw": 9,
+  "groundM": 291,
+  "antennaM": 209
+ },
+ {
+  "id": "pl-kielce-swiety-krzyz",
+  "name": "Kielce Święty Krzyż",
+  "lat": 50.86028,
+  "lon": 21.04833,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 44",
+   "MUX-3 ch 47",
+   "MUX-4 ch 42",
+   "MUX-6 ch 28",
+   "MUX-8 ch 8"
+  ],
+  "erpKw": 150,
+  "groundM": 582,
+  "antennaM": 146
+ },
+ {
+  "id": "pl-klodzko-czarna-gora",
+  "name": "Kłodzko Czarna Góra",
+  "lat": 50.25528,
+  "lon": 16.80194,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 33",
+   "MUX-2 ch 47",
+   "MUX-3 ch 25",
+   "MUX-4 ch 22",
+   "MUX-6 ch 46",
+   "MUX-8 ch 6"
+  ],
+  "erpKw": 50.12,
+  "groundM": 1132,
+  "antennaM": 52
+ },
+ {
+  "id": "pl-kobyla-gora",
+  "name": "Kobyla Góra",
+  "lat": 51.35389,
+  "lon": 17.88556,
+  "country": "PL",
+  "channels": [
+   "MUX-8 ch 8"
+  ],
+  "polarization": "H",
+  "erpKw": 15,
+  "groundM": 265,
+  "antennaM": 68
+ },
+ {
+  "id": "pl-komancza-g-krymieniec",
+  "name": "Komańcza g. Krymieniec",
+  "lat": 49.33333,
+  "lon": 22.06,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.013,
+  "groundM": 546,
+  "antennaM": 28
+ },
+ {
+  "id": "pl-koniakow-g-ochodzita",
+  "name": "Koniaków g. Ochodzita",
+  "lat": 49.54556,
+  "lon": 18.95556,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.034,
+  "groundM": 895,
+  "antennaM": 33
+ },
+ {
+  "id": "pl-konin-zolwieniec",
+  "name": "Konin Żółwieniec",
+  "lat": 52.39861,
+  "lon": 18.32778,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 45",
+   "MUX-3 ch 31",
+   "MUX-3 ch 36",
+   "MUX-4 ch 47",
+   "MUX-6 ch 48",
+   "MUX-8 ch 7"
+  ],
+  "erpKw": 100,
+  "groundM": 97,
+  "antennaM": 310
+ },
+ {
+  "id": "pl-koszalin-gologora",
+  "name": "Koszalin Gołogóra",
+  "lat": 54.00373,
+  "lon": 16.73821,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 37",
+   "MUX-2 ch 47",
+   "MUX-3 ch 38",
+   "MUX-3 ch 48",
+   "MUX-4 ch 28",
+   "MUX-6 ch 23",
+   "MUX-8 ch 7"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 205,
+  "antennaM": 260
+ },
+ {
+  "id": "pl-koszalin-gora-chelmska",
+  "name": "Koszalin Góra Chełmska",
+  "lat": 54.20361,
+  "lon": 16.22583,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 37",
+   "MUX-2 ch 47",
+   "MUX-3 ch 38",
+   "MUX-6 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 3.5,
+  "groundM": 103,
+  "antennaM": 76
+ },
+ {
+  "id": "pl-koszarawa-wzg-mendralowe",
+  "name": "Koszarawa wzg. Mendralowe",
+  "lat": 49.61556,
+  "lon": 19.38694,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.022,
+  "groundM": 620,
+  "antennaM": 28
+ },
+ {
+  "id": "pl-kowary-g-rudnik",
+  "name": "Kowary g. Rudnik",
+  "lat": 50.77083,
+  "lon": 15.85944,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 756,
+  "antennaM": 32
+ },
+ {
+  "id": "pl-krakow-choragwica",
+  "name": "Kraków Chorągwica",
+  "lat": 49.95861,
+  "lon": 20.08194,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 23",
+   "MUX-3 ch 22",
+   "MUX-4 ch 21",
+   "MUX-6 ch 25",
+   "MUX-8 ch 7"
+  ],
+  "erpKw": 130,
+  "groundM": 421,
+  "antennaM": 274
+ },
+ {
+  "id": "pl-krakow-krzemionki",
+  "name": "Kraków Krzemionki",
+  "lat": 50.03889,
+  "lon": 19.94611,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 23",
+   "MUX-3 ch 22",
+   "MUX-6 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 2.9,
+  "groundM": 240,
+  "antennaM": 64
+ },
+ {
+  "id": "pl-krasnik-ul-lubelska",
+  "name": "Kraśnik ul. Lubelska",
+  "lat": 50.92833,
+  "lon": 22.23778,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 0.057,
+  "groundM": 241,
+  "antennaM": 45
+ },
+ {
+  "id": "pl-kroscienko-g-stajkowa",
+  "name": "Krościenko g. Stajkowa",
+  "lat": 49.44806,
+  "lon": 20.43833,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 540,
+  "antennaM": 28
+ },
+ {
+  "id": "pl-krynica-g-jaworzyna",
+  "name": "Krynica g. Jaworzyna",
+  "lat": 49.41722,
+  "lon": 20.895,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 2,
+  "groundM": 1104,
+  "antennaM": 40
+ },
+ {
+  "id": "pl-krynica-zdroj-g-parkowa",
+  "name": "Krynica Zdrój g. Parkowa",
+  "lat": 49.41528,
+  "lon": 20.96583,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.022,
+  "groundM": 740,
+  "antennaM": 65
+ },
+ {
+  "id": "pl-krzemienna-g-maly-dzial",
+  "name": "Krzemienna g. Mały Dział",
+  "lat": 49.69056,
+  "lon": 22.17778,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 362,
+  "antennaM": 41
+ },
+ {
+  "id": "pl-kudowa-gora-parkowa",
+  "name": "Kudowa Góra Parkowa",
+  "lat": 50.44583,
+  "lon": 16.25,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.05,
+  "groundM": 470,
+  "antennaM": 50
+ },
+ {
+  "id": "pl-kulin-g-grodziec",
+  "name": "Kulin g. Grodziec",
+  "lat": 50.41333,
+  "lon": 16.33306,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.051,
+  "groundM": 800,
+  "antennaM": 37
+ },
+ {
+  "id": "pl-ladek-zdroj-g-dzielec",
+  "name": "Lądek Zdrój g. Dzielec",
+  "lat": 50.33722,
+  "lon": 16.87806,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.013,
+  "groundM": 530,
+  "antennaM": 38
+ },
+ {
+  "id": "pl-legnica-ul-piastowska",
+  "name": "Legnica ul. Piastowska",
+  "lat": 51.2125,
+  "lon": 16.16333,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 2.8,
+  "groundM": 120,
+  "antennaM": 81
+ },
+ {
+  "id": "pl-lesna-wzg-baworowo",
+  "name": "Leśna wzg. Baworowo",
+  "lat": 51.03222,
+  "lon": 15.27528,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.016,
+  "groundM": 312,
+  "antennaM": 32
+ },
+ {
+  "id": "pl-lezajsk-giedlarowa",
+  "name": "Leżajsk Giedlarowa",
+  "lat": 50.24806,
+  "lon": 22.405,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 41",
+   "MUX-3 ch 26",
+   "MUX-4 ch 31",
+   "MUX-6 ch 24",
+   "MUX-8 ch 6"
+  ],
+  "erpKw": 100,
+  "groundM": 224,
+  "antennaM": 141
+ },
+ {
+  "id": "pl-lebork-skorowo-nowe",
+  "name": "Lębork Skórowo Nowe",
+  "lat": 54.495,
+  "lon": 17.49833,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 37",
+   "MUX-2 ch 44",
+   "MUX-3 ch 48",
+   "MUX-6 ch 24",
+   "MUX-8 ch 6"
+  ],
+  "erpKw": 10.4,
+  "groundM": 97,
+  "antennaM": 93
+ },
+ {
+  "id": "pl-limanowa-g-lipowe",
+  "name": "Limanowa g. Lipowe",
+  "lat": 49.70472,
+  "lon": 20.40278,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.014,
+  "groundM": 532,
+  "antennaM": 42
+ },
+ {
+  "id": "pl-lipsk-ul-jermakowicza",
+  "name": "Lipsk ul. Jermakowicza",
+  "lat": 53.74444,
+  "lon": 23.40139,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 3,
+  "groundM": 135,
+  "antennaM": 42
+ },
+ {
+  "id": "pl-lipsko-ul-spacerowa",
+  "name": "Lipsko ul. Spacerowa",
+  "lat": 51.14972,
+  "lon": 21.64778,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 27"
+  ],
+  "polarization": "H",
+  "erpKw": 3,
+  "groundM": 165,
+  "antennaM": 52
+ },
+ {
+  "id": "pl-luban-nowa-karczma",
+  "name": "Lubań Nowa Karczma",
+  "lat": 51.14972,
+  "lon": 15.17389,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 20,
+  "groundM": 315,
+  "antennaM": 126
+ },
+ {
+  "id": "pl-lubawka-g-swieta",
+  "name": "Lubawka g. Święta",
+  "lat": 50.70306,
+  "lon": 16.01278,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.021,
+  "groundM": 694,
+  "antennaM": 37
+ },
+ {
+  "id": "pl-lubawka-ulanowice",
+  "name": "Lubawka Ulanowice",
+  "lat": 50.70222,
+  "lon": 15.99389,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.014,
+  "groundM": 526,
+  "antennaM": 16
+ },
+ {
+  "id": "pl-lubin-przemyslowa",
+  "name": "Lubin / Przemysłowa",
+  "lat": 51.375,
+  "lon": 16.18083,
+  "country": "PL",
+  "channels": [
+   "Local 7 ch 43"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 132,
+  "antennaM": 220
+ },
+ {
+  "id": "pl-lublin-bozy-dar",
+  "name": "Lublin Boży Dar",
+  "lat": 51.00472,
+  "lon": 22.65333,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 23",
+   "MUX-8 ch 12"
+  ],
+  "polarization": "H",
+  "erpKw": 30,
+  "groundM": 305,
+  "antennaM": 206
+ },
+ {
+  "id": "pl-lublin-piaski",
+  "name": "Lublin Piaski",
+  "lat": 51.13028,
+  "lon": 22.87,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 25",
+   "MUX-2 ch 39",
+   "MUX-3 ch 23",
+   "MUX-4 ch 21",
+   "MUX-6 ch 35",
+   "MUX-8 ch 12"
+  ],
+  "polarization": "H",
+  "erpKw": 110,
+  "groundM": 215,
+  "antennaM": 330
+ },
+ {
+  "id": "pl-lublin-ul-raabego",
+  "name": "Lublin ul. Raabego",
+  "lat": 51.24389,
+  "lon": 22.54472,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 25",
+   "MUX-2 ch 39",
+   "MUX-3 ch 23",
+   "MUX-6 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 1.2,
+  "groundM": 196,
+  "antennaM": 89
+ },
+ {
+  "id": "pl-lutowiska",
+  "name": "Lutowiska",
+  "lat": 49.24556,
+  "lon": 22.69583,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 640,
+  "antennaM": 43
+ },
+ {
+  "id": "pl-lapsze-wyzne-g-grandeus",
+  "name": "Łapsze Wyżne g. Grandeus",
+  "lat": 49.40111,
+  "lon": 20.19,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.028,
+  "groundM": 794,
+  "antennaM": 37
+ },
+ {
+  "id": "pl-lacko-g-cebulowka",
+  "name": "Łącko g. Cebulówka",
+  "lat": 49.53917,
+  "lon": 20.44056,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 660,
+  "antennaM": 36
+ },
+ {
+  "id": "pl-lobez-ul-podgorna",
+  "name": "Łobez ul. Podgórna",
+  "lat": 53.63139,
+  "lon": 15.62944,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 85,
+  "antennaM": 38
+ },
+ {
+  "id": "pl-lomza-szosa-zambrowska",
+  "name": "Łomża Szosa Zambrowska",
+  "lat": 53.16111,
+  "lon": 22.09417,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 22",
+   "MUX-3 ch 35",
+   "MUX-6 ch 38",
+   "MUX-8 ch 12"
+  ],
+  "erpKw": 5.01,
+  "groundM": 145,
+  "antennaM": 79
+ },
+ {
+  "id": "pl-lodz-dabrowa",
+  "name": "Łódź Dąbrowa",
+  "lat": 51.81139,
+  "lon": 19.56139,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 46",
+   "MUX-2 ch 45",
+   "MUX-3 ch 26",
+   "MUX-4 ch 21",
+   "MUX-6 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 60,
+  "groundM": 280,
+  "antennaM": 95
+ },
+ {
+  "id": "pl-lodz-zygry",
+  "name": "Łódź Zygry",
+  "lat": 51.77889,
+  "lon": 18.95171,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 46",
+   "MUX-2 ch 45",
+   "MUX-3 ch 26",
+   "MUX-4 ch 21",
+   "MUX-6 ch 24",
+   "MUX-8 ch 9"
+  ],
+  "polarization": "H",
+  "erpKw": 100,
+  "groundM": 155,
+  "antennaM": 346
+ },
+ {
+  "id": "pl-lysa-gora-k-dziwiszowa",
+  "name": "Łysa Góra k/Dziwiszowa",
+  "lat": 50.96083,
+  "lon": 15.80167,
+  "country": "PL",
+  "channels": [
+   "Local 1 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 691,
+  "antennaM": 71
+ },
+ {
+  "id": "pl-majdan",
+  "name": "Majdan",
+  "lat": 49.20056,
+  "lon": 22.30194,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 734,
+  "antennaM": 34
+ },
+ {
+  "id": "pl-makarki",
+  "name": "Makarki",
+  "lat": 52.54861,
+  "lon": 22.76944,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 8,
+  "groundM": 194,
+  "antennaM": 117
+ },
+ {
+  "id": "pl-mecina",
+  "name": "Męcina",
+  "lat": 49.65306,
+  "lon": 20.56556,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.014,
+  "groundM": 635,
+  "antennaM": 62
+ },
+ {
+  "id": "pl-mielnik-ul-poplaw",
+  "name": "Mielnik ul.Popław",
+  "lat": 52.335,
+  "lon": 23.04194,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 0.005,
+  "groundM": 164,
+  "antennaM": 17
+ },
+ {
+  "id": "pl-mieroszow-wzg-cmentarne",
+  "name": "Mieroszów wzg. Cmentarne",
+  "lat": 50.67028,
+  "lon": 16.18361,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.016,
+  "groundM": 540,
+  "antennaM": 37
+ },
+ {
+  "id": "pl-miedzybrodzie-g-zar",
+  "name": "Międzybrodzie g. Żar",
+  "lat": 49.7875,
+  "lon": 19.22472,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 4.5,
+  "groundM": 756,
+  "antennaM": 46
+ },
+ {
+  "id": "pl-mragowo-ul-spacerowa",
+  "name": "Mrągowo ul. Spacerowa",
+  "lat": 53.86667,
+  "lon": 21.29778,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 165,
+  "antennaM": 114
+ },
+ {
+  "id": "pl-muszyna-g-malnik",
+  "name": "Muszyna g. Malnik",
+  "lat": 49.35056,
+  "lon": 20.91139,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.015,
+  "groundM": 690,
+  "antennaM": 59
+ },
+ {
+  "id": "pl-niedzica-g-biala",
+  "name": "Niedzica g. Biała",
+  "lat": 49.42056,
+  "lon": 20.3075,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.041,
+  "groundM": 610,
+  "antennaM": 15
+ },
+ {
+  "id": "pl-nowa-ruda-g-krepiec",
+  "name": "Nowa Ruda g. Krępiec",
+  "lat": 50.57,
+  "lon": 16.4925,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.012,
+  "groundM": 635,
+  "antennaM": 49
+ },
+ {
+  "id": "pl-nowe-miasto-lubawskie-kurzetni",
+  "name": "Nowe Miasto Lubawskie Kurzętni",
+  "lat": 53.39611,
+  "lon": 19.57667,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 0.027,
+  "groundM": 135,
+  "antennaM": 31
+ },
+ {
+  "id": "pl-nowy-sacz-chruslice",
+  "name": "Nowy Sącz Chruślice",
+  "lat": 49.63333,
+  "lon": 20.7375,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.02,
+  "groundM": 450,
+  "antennaM": 59
+ },
+ {
+  "id": "pl-oborniki-wielkopolskie",
+  "name": "Oborniki Wielkopolskie",
+  "lat": 52.63972,
+  "lon": 16.79556,
+  "country": "PL",
+  "channels": [
+   "MUX-8 ch 9"
+  ],
+  "polarization": "V",
+  "erpKw": 5.5,
+  "groundM": 75,
+  "antennaM": 90
+ },
+ {
+  "id": "pl-ochotnica-dolna-g-koci-zamek",
+  "name": "Ochotnica Dolna g. Koci Zamek",
+  "lat": 49.52,
+  "lon": 20.31833,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 588,
+  "antennaM": 36
+ },
+ {
+  "id": "pl-ochotnica-gorna-g-utocze",
+  "name": "Ochotnica Górna g. Utocze",
+  "lat": 49.51278,
+  "lon": 20.2425,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 656,
+  "antennaM": 38
+ },
+ {
+  "id": "pl-ogrodzieniec",
+  "name": "Ogrodzieniec",
+  "lat": 50.46778,
+  "lon": 19.60194,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 4,
+  "groundM": 429,
+  "antennaM": 85
+ },
+ {
+  "id": "pl-olesno-ul-lesna",
+  "name": "Olesno ul. Leśna",
+  "lat": 50.89083,
+  "lon": 18.43639,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 30,
+  "groundM": 245,
+  "antennaM": 63
+ },
+ {
+  "id": "pl-olszanica-g-kiczera",
+  "name": "Olszanica g. Kiczera",
+  "lat": 49.47333,
+  "lon": 22.44417,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 410,
+  "antennaM": 37
+ },
+ {
+  "id": "pl-olsztyn-pieczewo",
+  "name": "Olsztyn Pieczewo",
+  "lat": 53.75306,
+  "lon": 20.51838,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 26",
+   "MUX-2 ch 28",
+   "MUX-3 ch 23",
+   "MUX-4 ch 21",
+   "MUX-6 ch 45",
+   "MUX-8 ch 9"
+  ],
+  "polarization": "H",
+  "erpKw": 110,
+  "groundM": 150,
+  "antennaM": 345
+ },
+ {
+  "id": "pl-opole-chrzelice",
+  "name": "Opole Chrzelice",
+  "lat": 50.49528,
+  "lon": 17.72806,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 29",
+   "MUX-2 ch 23",
+   "MUX-3 ch 34",
+   "MUX-4 ch 21",
+   "MUX-6 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 120,
+  "groundM": 188,
+  "antennaM": 201
+ },
+ {
+  "id": "pl-opole-korfantego",
+  "name": "Opole Korfantego",
+  "lat": 50.66222,
+  "lon": 17.92389,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 29",
+   "MUX-2 ch 23",
+   "MUX-3 ch 34",
+   "MUX-6 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 8,
+  "groundM": 158,
+  "antennaM": 74
+ },
+ {
+  "id": "pl-ornontowice",
+  "name": "Ornontowice",
+  "lat": 50.17306,
+  "lon": 18.7525,
+  "country": "PL",
+  "channels": [
+   "Local 2 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 2,
+  "groundM": 290,
+  "antennaM": 122
+ },
+ {
+  "id": "pl-ostroleka-lawy",
+  "name": "Ostrołęka Ławy",
+  "lat": 53.07833,
+  "lon": 21.62833,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 26",
+   "MUX-2 ch 28",
+   "MUX-3 ch 42",
+   "MUX-6 ch 40"
+  ],
+  "polarization": "H",
+  "erpKw": 60.26,
+  "groundM": 105,
+  "antennaM": 125
+ },
+ {
+  "id": "pl-ostroleka-ul-kopernika",
+  "name": "Ostrołęka ul. Kopernika",
+  "lat": 53.08111,
+  "lon": 21.57194,
+  "country": "PL",
+  "channels": [
+   "MUX-8 ch 12"
+  ],
+  "polarization": "V",
+  "erpKw": 11,
+  "groundM": 96,
+  "antennaM": 80
+ },
+ {
+  "id": "pl-ostrow-mazowiecka-podborze",
+  "name": "Ostrów Mazowiecka Podborze",
+  "lat": 52.82417,
+  "lon": 21.92861,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 0.038,
+  "groundM": 140,
+  "antennaM": 35
+ },
+ {
+  "id": "pl-piechowice-gorzyniec",
+  "name": "Piechowice Górzyniec",
+  "lat": 50.85139,
+  "lon": 15.57417,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.019,
+  "groundM": 442,
+  "antennaM": 34
+ },
+ {
+  "id": "pl-pila-rusinowo",
+  "name": "Piła Rusinowo",
+  "lat": 53.17056,
+  "lon": 16.26139,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 44",
+   "MUX-3 ch 31",
+   "MUX-3 ch 33",
+   "MUX-4 ch 42",
+   "MUX-6 ch 24",
+   "MUX-8 ch 9"
+  ],
+  "erpKw": 100,
+  "groundM": 135,
+  "antennaM": 309
+ },
+ {
+  "id": "pl-piwniczna-g-kicarz",
+  "name": "Piwniczna g. Kicarz",
+  "lat": 49.43583,
+  "lon": 20.7325,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.026,
+  "groundM": 700,
+  "antennaM": 33
+ },
+ {
+  "id": "pl-plechow",
+  "name": "Plechów",
+  "lat": 50.22306,
+  "lon": 20.53278,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 1.5,
+  "groundM": 254,
+  "antennaM": 72
+ },
+ {
+  "id": "pl-plock-rachocin",
+  "name": "Płock Rachocin",
+  "lat": 52.89083,
+  "lon": 19.64972,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 44",
+   "MUX-3 ch 36",
+   "MUX-3 ch 39",
+   "MUX-4 ch 47",
+   "MUX-6 ch 25",
+   "MUX-8 ch 12"
+  ],
+  "erpKw": 100,
+  "groundM": 114,
+  "antennaM": 266
+ },
+ {
+  "id": "pl-plock-radziwie",
+  "name": "Płock Radziwie",
+  "lat": 52.52778,
+  "lon": 19.65913,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 44",
+   "MUX-3 ch 39",
+   "MUX-4 ch 47",
+   "MUX-6 ch 25",
+   "MUX-8 ch 12"
+  ],
+  "erpKw": 40,
+  "groundM": 57,
+  "antennaM": 133
+ },
+ {
+  "id": "pl-polana-g-szeroka-laka",
+  "name": "Polana g. Szeroka Łąka",
+  "lat": 49.295,
+  "lon": 22.56722,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.014,
+  "groundM": 618,
+  "antennaM": 32
+ },
+ {
+  "id": "pl-poreba-wielka-wzn-nowa-wies",
+  "name": "Poręba Wielka wzn. Nowa Wieś",
+  "lat": 49.61139,
+  "lon": 20.07667,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.015,
+  "groundM": 606,
+  "antennaM": 41
+ },
+ {
+  "id": "pl-posada-jasliska",
+  "name": "Posada Jaśliska",
+  "lat": 49.42944,
+  "lon": 21.81472,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.02,
+  "groundM": 520,
+  "antennaM": 25
+ },
+ {
+  "id": "pl-poznan-akademia-ekonomiczna",
+  "name": "Poznań Akademia Ekonomiczna",
+  "lat": 52.40472,
+  "lon": 16.92167,
+  "country": "PL",
+  "channels": [
+   "MUX-8 ch 9"
+  ],
+  "polarization": "H",
+  "erpKw": 0.5,
+  "groundM": 75,
+  "antennaM": 97
+ },
+ {
+  "id": "pl-poznan-piatkowo",
+  "name": "Poznań Piątkowo",
+  "lat": 52.45917,
+  "lon": 16.90556,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 29",
+   "MUX-2 ch 23",
+   "MUX-3 ch 27",
+   "MUX-6 ch 39"
+  ],
+  "polarization": "H",
+  "erpKw": 20,
+  "groundM": 105,
+  "antennaM": 123
+ },
+ {
+  "id": "pl-poznan-srem",
+  "name": "Poznań Śrem",
+  "lat": 52.11722,
+  "lon": 16.98417,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 29",
+   "MUX-2 ch 23",
+   "MUX-3 ch 27",
+   "MUX-4 ch 42",
+   "MUX-6 ch 39",
+   "MUX-8 ch 7"
+  ],
+  "polarization": "H",
+  "erpKw": 110,
+  "groundM": 87,
+  "antennaM": 276
+ },
+ {
+  "id": "pl-pruchnik-wzn-na-zadach",
+  "name": "Pruchnik wzn. Na Zadach",
+  "lat": 49.90111,
+  "lon": 22.485,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 26"
+  ],
+  "polarization": "H",
+  "erpKw": 0.095,
+  "groundM": 358,
+  "antennaM": 38
+ },
+ {
+  "id": "pl-przedborz-ul-radomszczanska",
+  "name": "Przedbórz ul. Radomszczańska",
+  "lat": 51.08778,
+  "lon": 19.8525,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 26"
+  ],
+  "polarization": "H",
+  "erpKw": 0.02,
+  "groundM": 205,
+  "antennaM": 53
+ },
+ {
+  "id": "pl-przemysl-tatarska-gora",
+  "name": "Przemyśl Tatarska Góra",
+  "lat": 49.77333,
+  "lon": 22.76583,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 41",
+   "MUX-3 ch 26",
+   "MUX-6 ch 24",
+   "MUX-8 ch 6"
+  ],
+  "erpKw": 20,
+  "groundM": 330,
+  "antennaM": 81
+ },
+ {
+  "id": "pl-przysucha-kozlowiec",
+  "name": "Przysucha Kozłowiec",
+  "lat": 51.35861,
+  "lon": 20.57198,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 44",
+   "MUX-3 ch 26",
+   "MUX-3 ch 47",
+   "MUX-4 ch 42",
+   "MUX-6 ch 28",
+   "MUX-8 ch 8"
+  ],
+  "erpKw": 50.12,
+  "groundM": 309,
+  "antennaM": 195
+ },
+ {
+  "id": "pl-rabka-lubon-wielki",
+  "name": "Rabka Luboń Wielki",
+  "lat": 49.65306,
+  "lon": 19.99194,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 36",
+   "MUX-3 ch 22",
+   "MUX-6 ch 28",
+   "MUX-8 ch 7"
+  ],
+  "erpKw": 10,
+  "groundM": 1011,
+  "antennaM": 48
+ },
+ {
+  "id": "pl-raciborz-ul-cmentarna",
+  "name": "Racibórz ul. Cmentarna",
+  "lat": 50.085,
+  "lon": 18.19056,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.026,
+  "groundM": 250,
+  "antennaM": 45
+ },
+ {
+  "id": "pl-raclawice-wies",
+  "name": "Racławice Wieś",
+  "lat": 50.20417,
+  "lon": 19.67444,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 400,
+  "antennaM": 20
+ },
+ {
+  "id": "pl-radkow-g-guzowata",
+  "name": "Radków g. Guzowata",
+  "lat": 50.50583,
+  "lon": 16.37778,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.026,
+  "groundM": 467,
+  "antennaM": 22
+ },
+ {
+  "id": "pl-radom-ul-przytycka",
+  "name": "Radom ul. Przytycka",
+  "lat": 51.40811,
+  "lon": 21.11389,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 44",
+   "MUX-3 ch 27",
+   "MUX-6 ch 28",
+   "MUX-8 ch 8"
+  ],
+  "erpKw": 50,
+  "groundM": 168,
+  "antennaM": 164
+ },
+ {
+  "id": "pl-rajcza-g-hutyrow",
+  "name": "Rajcza g. Hutyrów",
+  "lat": 49.48722,
+  "lon": 19.09611,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.022,
+  "groundM": 760,
+  "antennaM": 28
+ },
+ {
+  "id": "pl-rozan",
+  "name": "Różan",
+  "lat": 52.88389,
+  "lon": 21.40028,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 26",
+   "MUX-2 ch 28",
+   "MUX-3 ch 42",
+   "MUX-4 ch 21",
+   "MUX-6 ch 40"
+  ],
+  "polarization": "H",
+  "erpKw": 12,
+  "groundM": 115,
+  "antennaM": 81
+ },
+ {
+  "id": "pl-rybnik-chwalowice",
+  "name": "Rybnik / Chwałowice",
+  "lat": 50.06861,
+  "lon": 18.5525,
+  "country": "PL",
+  "channels": [
+   "Local 2 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 260,
+  "antennaM": 51
+ },
+ {
+  "id": "pl-rymanow-zdroj-wzn-zamczyska",
+  "name": "Rymanów Zdrój wzn. Zamczyska",
+  "lat": 49.54583,
+  "lon": 21.855,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 460,
+  "antennaM": 32
+ },
+ {
+  "id": "pl-rytro-g-cycowka",
+  "name": "Rytro g. Cycówka",
+  "lat": 49.49333,
+  "lon": 20.67556,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 419,
+  "antennaM": 36
+ },
+ {
+  "id": "pl-rzepedz-g-sokoliska",
+  "name": "Rzepedź g. Sokoliska",
+  "lat": 49.35167,
+  "lon": 22.10167,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 630,
+  "antennaM": 45
+ },
+ {
+  "id": "pl-rzeszow-baranowka",
+  "name": "Rzeszów Baranówka",
+  "lat": 50.05028,
+  "lon": 21.98611,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 32",
+   "MUX-3 ch 29",
+   "MUX-6 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 4.5,
+  "groundM": 223,
+  "antennaM": 57
+ },
+ {
+  "id": "pl-rzeszow-sucha-gora",
+  "name": "Rzeszów Sucha Góra",
+  "lat": 49.75611,
+  "lon": 21.81278,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 32",
+   "MUX-3 ch 29",
+   "MUX-4 ch 31",
+   "MUX-6 ch 35",
+   "MUX-8 ch 6"
+  ],
+  "erpKw": 100,
+  "groundM": 580,
+  "antennaM": 141
+ },
+ {
+  "id": "pl-sandomierz",
+  "name": "Sandomierz",
+  "lat": 50.69833,
+  "lon": 21.76528,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 0.5,
+  "groundM": 197,
+  "antennaM": 70
+ },
+ {
+  "id": "pl-sanok-g-parkowa",
+  "name": "Sanok g. Parkowa",
+  "lat": 49.56194,
+  "lon": 22.19972,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 354,
+  "antennaM": 37
+ },
+ {
+  "id": "pl-sieciechow",
+  "name": "Sieciechów",
+  "lat": 52.25139,
+  "lon": 19.38306,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 46",
+   "MUX-2 ch 45",
+   "MUX-3 ch 33",
+   "MUX-6 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 8,
+  "groundM": 126,
+  "antennaM": 81
+ },
+ {
+  "id": "pl-siedlce-losice",
+  "name": "Siedlce Łosice",
+  "lat": 52.18556,
+  "lon": 22.78278,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 39",
+   "MUX-3 ch 31",
+   "MUX-3 ch 33",
+   "MUX-4 ch 32",
+   "MUX-6 ch 36",
+   "MUX-8 ch 9"
+  ],
+  "erpKw": 65,
+  "groundM": 185,
+  "antennaM": 298
+ },
+ {
+  "id": "pl-siedlce-ul-blonie",
+  "name": "Siedlce ul. Błonie",
+  "lat": 52.17056,
+  "lon": 22.27944,
+  "country": "PL",
+  "channels": [
+   "MUX-8 ch 9"
+  ],
+  "polarization": "V",
+  "erpKw": 5,
+  "groundM": 151,
+  "antennaM": 73
+ },
+ {
+  "id": "pl-skierniewice-bartniki",
+  "name": "Skierniewice Bartniki",
+  "lat": 52.01611,
+  "lon": 20.23278,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 29",
+   "MUX-3 ch 33",
+   "MUX-6 ch 48",
+   "MUX-8 ch 7"
+  ],
+  "polarization": "H",
+  "erpKw": 89,
+  "groundM": 108,
+  "antennaM": 136
+ },
+ {
+  "id": "pl-slupiec-g-koscielec",
+  "name": "Słupiec g. Kościelec",
+  "lat": 50.55111,
+  "lon": 16.53528,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 498,
+  "antennaM": 18
+ },
+ {
+  "id": "pl-slupsk-bierkowo",
+  "name": "Słupsk Bierkowo",
+  "lat": 54.48528,
+  "lon": 16.94167,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 48"
+  ],
+  "polarization": "H",
+  "erpKw": 7,
+  "groundM": 55,
+  "antennaM": 121
+ },
+ {
+  "id": "pl-sokolowsko-polana",
+  "name": "Sokołowsko Polana",
+  "lat": 50.68417,
+  "lon": 16.24361,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 610,
+  "antennaM": 43
+ },
+ {
+  "id": "pl-solina-g-jawor",
+  "name": "Solina g. Jawor",
+  "lat": 49.38278,
+  "lon": 22.48917,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 32",
+   "MUX-3 ch 29",
+   "MUX-4 ch 31",
+   "MUX-6 ch 35",
+   "MUX-8 ch 6"
+  ],
+  "erpKw": 20,
+  "groundM": 723,
+  "antennaM": 90
+ },
+ {
+  "id": "pl-solina-g-plasza",
+  "name": "Solina g. Plasza",
+  "lat": 49.39806,
+  "lon": 22.44667,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 505,
+  "antennaM": 31
+ },
+ {
+  "id": "pl-starachowice-ul-martenowska",
+  "name": "Starachowice ul. Martenowska",
+  "lat": 51.04861,
+  "lon": 21.09389,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 47"
+  ],
+  "polarization": "H",
+  "erpKw": 0.055,
+  "groundM": 260,
+  "antennaM": 75
+ },
+ {
+  "id": "pl-stronie-slaskie-os-morawka",
+  "name": "Stronie Śląskie os. Morawka",
+  "lat": 50.28417,
+  "lon": 16.88972,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.011,
+  "groundM": 573,
+  "antennaM": 19
+ },
+ {
+  "id": "pl-stryszawa-gora-wojewodka",
+  "name": "Stryszawa góra Wojewódka",
+  "lat": 49.71639,
+  "lon": 19.50806,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.034,
+  "groundM": 603,
+  "antennaM": 65
+ },
+ {
+  "id": "pl-stryszow-g-stryszow",
+  "name": "Stryszów g. Stryszów",
+  "lat": 49.83,
+  "lon": 19.63778,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.03,
+  "groundM": 418,
+  "antennaM": 32
+ },
+ {
+  "id": "pl-strzezow-miechow",
+  "name": "Strzeżów Miechów",
+  "lat": 50.38278,
+  "lon": 20.04944,
+  "country": "PL",
+  "channels": [
+   "MUX-8 ch 7"
+  ],
+  "polarization": "V",
+  "erpKw": 1.5,
+  "groundM": 386,
+  "antennaM": 74
+ },
+ {
+  "id": "pl-strzyzow-dzialy",
+  "name": "Strzyżów Działy",
+  "lat": 49.88083,
+  "lon": 21.80139,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.0398,
+  "groundM": 386,
+  "antennaM": 51
+ },
+ {
+  "id": "pl-stuposiany-g-czereszna",
+  "name": "Stuposiany g. Czereszna",
+  "lat": 49.17556,
+  "lon": 22.69778,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.043,
+  "groundM": 686,
+  "antennaM": 55
+ },
+ {
+  "id": "pl-sucha-beskidzka-g-sumerowka",
+  "name": "Sucha Beskidzka g. Sumerówka",
+  "lat": 49.72889,
+  "lon": 19.61139,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.083,
+  "groundM": 471,
+  "antennaM": 33
+ },
+ {
+  "id": "pl-suwalki-krzemianucha",
+  "name": "Suwałki Krzemianucha",
+  "lat": 54.19583,
+  "lon": 22.87278,
+  "country": "PL",
+  "channels": [
+   "MUX Litwa ch 23",
+   "MUX-1 ch 43",
+   "MUX-2 ch 22",
+   "MUX-3 ch 29",
+   "MUX-4 ch 24",
+   "MUX-6 ch 36",
+   "MUX-8 ch 7"
+  ],
+  "erpKw": 20,
+  "groundM": 250,
+  "antennaM": 227
+ },
+ {
+  "id": "pl-szczawnica-g-jarmuta",
+  "name": "Szczawnica g. Jarmuta",
+  "lat": 49.41083,
+  "lon": 20.50556,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 787,
+  "antennaM": 32
+ },
+ {
+  "id": "pl-szczawnica-g-przehyba",
+  "name": "Szczawnica g. Przehyba",
+  "lat": 49.46722,
+  "lon": 20.55389,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 36",
+   "MUX-3 ch 34",
+   "MUX-6 ch 45",
+   "MUX-8 ch 7"
+  ],
+  "erpKw": 22,
+  "groundM": 1150,
+  "antennaM": 81
+ },
+ {
+  "id": "pl-szczecin-kolowo",
+  "name": "Szczecin Kołowo",
+  "lat": 53.33366,
+  "lon": 14.67477,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 37",
+   "MUX-2 ch 34",
+   "MUX-3 ch 48",
+   "MUX-4 ch 30",
+   "MUX-6 ch 41",
+   "MUX-8 ch 6"
+  ],
+  "polarization": "H",
+  "erpKw": 120,
+  "groundM": 140,
+  "antennaM": 258
+ },
+ {
+  "id": "pl-szczecin-warszewo",
+  "name": "Szczecin Warszewo",
+  "lat": 53.47507,
+  "lon": 14.54396,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 37",
+   "MUX-2 ch 34",
+   "MUX-3 ch 48",
+   "MUX-6 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 14,
+  "groundM": 105,
+  "antennaM": 75
+ },
+ {
+  "id": "pl-szczuczyn",
+  "name": "Szczuczyn",
+  "lat": 53.57833,
+  "lon": 22.35194,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 138,
+  "antennaM": 63
+ },
+ {
+  "id": "pl-szczyrk-dw-centrum",
+  "name": "Szczyrk DW. Centrum",
+  "lat": 49.71972,
+  "lon": 19.03111,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.018,
+  "groundM": 576,
+  "antennaM": 22
+ },
+ {
+  "id": "pl-szczyrk-poziomkowa",
+  "name": "Szczyrk Poziomkowa",
+  "lat": 49.7225,
+  "lon": 19.00667,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 597,
+  "antennaM": 17
+ },
+ {
+  "id": "pl-szczyrk-ul-salmopolska",
+  "name": "Szczyrk ul. Salmopolska",
+  "lat": 49.69472,
+  "lon": 18.98583,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.011,
+  "groundM": 610,
+  "antennaM": 25
+ },
+ {
+  "id": "pl-szczytna-g-szczytnik",
+  "name": "Szczytna g. Szczytnik",
+  "lat": 50.41194,
+  "lon": 16.45778,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 483,
+  "antennaM": 20
+ },
+ {
+  "id": "pl-szczytna-szklana-gora",
+  "name": "Szczytna Szklana Góra",
+  "lat": 50.40139,
+  "lon": 16.45278,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 466,
+  "antennaM": 14
+ },
+ {
+  "id": "pl-szymbark",
+  "name": "Szymbark",
+  "lat": 54.21056,
+  "lon": 18.12861,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22",
+   "MUX-8 ch 6"
+  ],
+  "erpKw": 30,
+  "groundM": 306,
+  "antennaM": 76
+ },
+ {
+  "id": "pl-szyndzielnia",
+  "name": "Szyndzielnia",
+  "lat": 49.76056,
+  "lon": 19.00139,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 950,
+  "antennaM": 21
+ },
+ {
+  "id": "pl-sciegny-g-pohulanka",
+  "name": "Ścięgny g. Pohulanka",
+  "lat": 50.77139,
+  "lon": 15.75556,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 45",
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 710,
+  "antennaM": 35
+ },
+ {
+  "id": "pl-swidnica",
+  "name": "Świdnica",
+  "lat": 50.84167,
+  "lon": 16.46361,
+  "country": "PL",
+  "channels": [
+   "Local 4 ch 27"
+  ],
+  "polarization": "H",
+  "erpKw": 2,
+  "groundM": 252,
+  "antennaM": 42
+ },
+ {
+  "id": "pl-swieradow-zdroj-g-zajecznik",
+  "name": "Świeradów Zdrój g. Zajęcznik",
+  "lat": 50.92056,
+  "lon": 15.33806,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 572,
+  "antennaM": 38
+ },
+ {
+  "id": "pl-swierczow",
+  "name": "Świerczów",
+  "lat": 50.96583,
+  "lon": 17.76,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 29",
+   "MUX-2 ch 23",
+   "MUX-3 ch 34",
+   "MUX-6 ch 42"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 165,
+  "antennaM": 79
+ },
+ {
+  "id": "pl-swierzawa-ul-mickiewicza",
+  "name": "Świerzawa ul. Mickiewicza",
+  "lat": 51.01167,
+  "lon": 15.905,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.014,
+  "groundM": 298,
+  "antennaM": 37
+ },
+ {
+  "id": "pl-swinoujscie",
+  "name": "Świnoujście",
+  "lat": 53.91694,
+  "lon": 14.25917,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 48"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 2,
+  "antennaM": 70
+ },
+ {
+  "id": "pl-tarnawa-g-makowka",
+  "name": "Tarnawa g. Makówka",
+  "lat": 49.46444,
+  "lon": 22.26306,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.013,
+  "groundM": 472,
+  "antennaM": 30
+ },
+ {
+  "id": "pl-tarnobrzeg-machow",
+  "name": "Tarnobrzeg Machów",
+  "lat": 50.52411,
+  "lon": 21.63856,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 41",
+   "MUX-3 ch 26",
+   "MUX-6 ch 24",
+   "MUX-8 ch 8"
+  ],
+  "polarization": "H",
+  "erpKw": 23.23,
+  "groundM": 169,
+  "antennaM": 127
+ },
+ {
+  "id": "pl-tarnow-gora-sw-marcina",
+  "name": "Tarnów Góra Św. Marcina",
+  "lat": 49.98361,
+  "lon": 21.0125,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 23",
+   "MUX-2 ch 36",
+   "MUX-3 ch 22",
+   "MUX-3 ch 29",
+   "MUX-4 ch 21",
+   "MUX-6 ch 45",
+   "MUX-8 ch 7"
+  ],
+  "polarization": "H",
+  "erpKw": 50.12,
+  "groundM": 375,
+  "antennaM": 95
+ },
+ {
+  "id": "pl-tomaszow-mazowiecki",
+  "name": "Tomaszów Mazowiecki",
+  "lat": 51.53,
+  "lon": 20.01333,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 26"
+  ],
+  "polarization": "H",
+  "erpKw": 8,
+  "groundM": 170,
+  "antennaM": 69
+ },
+ {
+  "id": "pl-tomaszow-mazowiecki-2",
+  "name": "Tomaszów Mazowiecki",
+  "lat": 51.54778,
+  "lon": 20.045,
+  "country": "PL",
+  "channels": [
+   "Local 3 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 1.2,
+  "groundM": 161,
+  "antennaM": 152
+ },
+ {
+  "id": "pl-torun-grebocin-cergia",
+  "name": "Toruń Grębocin Cergia",
+  "lat": 53.04778,
+  "lon": 18.69306,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 32",
+   "MUX-3 ch 36",
+   "MUX-6 ch 41",
+   "MUX-8 ch 8"
+  ],
+  "polarization": "H",
+  "erpKw": 21,
+  "groundM": 71,
+  "antennaM": 130
+ },
+ {
+  "id": "pl-trojca-g-jaworow",
+  "name": "Trójca g. Jaworów",
+  "lat": 49.66417,
+  "lon": 22.54139,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.0151,
+  "groundM": 495,
+  "antennaM": 32
+ },
+ {
+  "id": "pl-trzebiatow-ul-wodna",
+  "name": "Trzebiatów ul. Wodna",
+  "lat": 54.06194,
+  "lon": 15.2675,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 12,
+  "antennaM": 30
+ },
+ {
+  "id": "pl-trzebnica-g-farna",
+  "name": "Trzebnica g. Farna",
+  "lat": 51.30278,
+  "lon": 17.03556,
+  "country": "PL",
+  "channels": [
+   "MUX-8 ch 6"
+  ],
+  "polarization": "V",
+  "erpKw": 2,
+  "groundM": 252,
+  "antennaM": 43
+ },
+ {
+  "id": "pl-trzesacz",
+  "name": "Trzęsacz",
+  "lat": 54.07611,
+  "lon": 14.99722,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 38"
+  ],
+  "polarization": "H",
+  "erpKw": 0.1,
+  "groundM": 11,
+  "antennaM": 62
+ },
+ {
+  "id": "pl-tyble",
+  "name": "Tyble",
+  "lat": 51.32083,
+  "lon": 18.31806,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 26"
+  ],
+  "polarization": "H",
+  "erpKw": 2,
+  "groundM": 175,
+  "antennaM": 85
+ },
+ {
+  "id": "pl-tylawa-g-dzial",
+  "name": "Tylawa g. Dział",
+  "lat": 49.45667,
+  "lon": 21.71361,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.02,
+  "groundM": 610,
+  "antennaM": 38
+ },
+ {
+  "id": "pl-tylicz-g-horb",
+  "name": "Tylicz g. Horb",
+  "lat": 49.3875,
+  "lon": 21.03417,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.023,
+  "groundM": 650,
+  "antennaM": 34
+ },
+ {
+  "id": "pl-tylmanowa-g-matuszek",
+  "name": "Tylmanowa g. Matuszek",
+  "lat": 49.46778,
+  "lon": 20.42111,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.029,
+  "groundM": 600,
+  "antennaM": 37
+ },
+ {
+  "id": "pl-tymbark-g-podlopien",
+  "name": "Tymbark g. Podłopień",
+  "lat": 49.71861,
+  "lon": 20.305,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.023,
+  "groundM": 551,
+  "antennaM": 20
+ },
+ {
+  "id": "pl-ujsoly-g-kubiesowka",
+  "name": "Ujsoły g. Kubiesówka",
+  "lat": 49.47222,
+  "lon": 19.16917,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.017,
+  "groundM": 855,
+  "antennaM": 37
+ },
+ {
+  "id": "pl-ustron-g-czantoria",
+  "name": "Ustroń g. Czantoria",
+  "lat": 49.68278,
+  "lon": 18.81889,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.025,
+  "groundM": 839,
+  "antennaM": 45
+ },
+ {
+  "id": "pl-ustrzyki-dolne-g-gromadzyn",
+  "name": "Ustrzyki Dolne g. Gromadzyń",
+  "lat": 49.42083,
+  "lon": 22.5925,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.016,
+  "groundM": 650,
+  "antennaM": 41
+ },
+ {
+  "id": "pl-walim-g-ostra",
+  "name": "Walim g. Ostra",
+  "lat": 50.69056,
+  "lon": 16.44139,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 25"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 642,
+  "antennaM": 14
+ },
+ {
+  "id": "pl-walbrzych-chelmiec",
+  "name": "Wałbrzych Chełmiec",
+  "lat": 50.77911,
+  "lon": 16.21022,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 33",
+   "MUX-2 ch 47",
+   "MUX-3 ch 25",
+   "MUX-6 ch 46",
+   "MUX-8 ch 6"
+  ],
+  "erpKw": 20,
+  "groundM": 850,
+  "antennaM": 75
+ },
+ {
+  "id": "pl-warszawa-pkin",
+  "name": "Warszawa PKiN",
+  "lat": 52.23167,
+  "lon": 21.00611,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 29",
+   "MUX-3 ch 27",
+   "MUX-4 ch 34",
+   "MUX-6 ch 48",
+   "MUX-8 ch 7"
+  ],
+  "polarization": "H",
+  "erpKw": 17,
+  "groundM": 112,
+  "antennaM": 226
+ },
+ {
+  "id": "pl-warszawa-raszyn",
+  "name": "Warszawa Raszyn",
+  "lat": 52.0725,
+  "lon": 20.88389,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 29",
+   "MUX-3 ch 27",
+   "MUX-4 ch 34",
+   "MUX-6 ch 48",
+   "MUX-8 ch 7"
+  ],
+  "polarization": "H",
+  "erpKw": 130,
+  "groundM": 119,
+  "antennaM": 327
+ },
+ {
+  "id": "pl-wagrowiec-ul-mickiewicza",
+  "name": "Wągrowiec ul. Mickiewicza",
+  "lat": 52.81556,
+  "lon": 17.205,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 31"
+  ],
+  "polarization": "H",
+  "erpKw": 0.05,
+  "groundM": 87,
+  "antennaM": 35
+ },
+ {
+  "id": "pl-wegierska-gorka-g-przybedza",
+  "name": "Węgierska Górka g. Przybędza",
+  "lat": 49.62389,
+  "lon": 19.13,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.037,
+  "groundM": 418,
+  "antennaM": 35
+ },
+ {
+  "id": "pl-winiary",
+  "name": "Winiary",
+  "lat": 49.89472,
+  "lon": 20.14333,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 232,
+  "antennaM": 27
+ },
+ {
+  "id": "pl-wisla-os-kozince",
+  "name": "Wisła os. Kozińce",
+  "lat": 49.61861,
+  "lon": 18.89806,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.076,
+  "groundM": 775,
+  "antennaM": 45
+ },
+ {
+  "id": "pl-wisla-skrzyczne",
+  "name": "Wisła Skrzyczne",
+  "lat": 49.685,
+  "lon": 19.02958,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 23",
+   "MUX-3 ch 41",
+   "MUX-4 ch 21",
+   "MUX-6 ch 24",
+   "MUX-8 ch 7"
+  ],
+  "erpKw": 50.12,
+  "groundM": 1250,
+  "antennaM": 82
+ },
+ {
+  "id": "pl-wlen-modrzewie",
+  "name": "Wleń Modrzewie",
+  "lat": 51.01639,
+  "lon": 15.68861,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.018,
+  "groundM": 300,
+  "antennaM": 16
+ },
+ {
+  "id": "pl-wloclawek-pl-wolnosci",
+  "name": "Włocławek Pl. Wolności",
+  "lat": 52.65583,
+  "lon": 19.06583,
+  "country": "PL",
+  "channels": [
+   "MUX-8 ch 12"
+  ],
+  "polarization": "V",
+  "erpKw": 0.2,
+  "groundM": 60,
+  "antennaM": 50
+ },
+ {
+  "id": "pl-wloclawek-zazamcze",
+  "name": "Włocławek Zazamcze",
+  "lat": 52.66056,
+  "lon": 19.04861,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 36"
+  ],
+  "polarization": "H",
+  "erpKw": 6,
+  "groundM": 56,
+  "antennaM": 110
+ },
+ {
+  "id": "pl-wlodawa-ul-zolnierzy-win-22",
+  "name": "Włodawa ul. Żołnierzy WiN 22",
+  "lat": 51.55333,
+  "lon": 23.53667,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 25",
+   "MUX-2 ch 39",
+   "MUX-3 ch 23",
+   "MUX-6 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 1,
+  "groundM": 174,
+  "antennaM": 96
+ },
+ {
+  "id": "pl-wojcieszow-g-milek",
+  "name": "Wojcieszów g. Miłek",
+  "lat": 50.93972,
+  "lon": 15.93167,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.023,
+  "groundM": 565,
+  "antennaM": 22
+ },
+ {
+  "id": "pl-wolbrom-chelm",
+  "name": "Wolbrom Chełm",
+  "lat": 50.36056,
+  "lon": 19.77944,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.0501,
+  "groundM": 479,
+  "antennaM": 40
+ },
+ {
+  "id": "pl-wolkowyja-g-czakow",
+  "name": "Wołkowyja g. Czaków",
+  "lat": 49.32556,
+  "lon": 22.40833,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 583,
+  "antennaM": 32
+ },
+ {
+  "id": "pl-wroclaw-sky-tower",
+  "name": "Wrocław / Sky Tower",
+  "lat": 51.09444,
+  "lon": 17.01889,
+  "country": "PL",
+  "channels": [
+   "Local 4 ch 27"
+  ],
+  "polarization": "H",
+  "erpKw": 2,
+  "groundM": 123,
+  "antennaM": 215
+ },
+ {
+  "id": "pl-wroclaw-sleza",
+  "name": "Wrocław Ślęża",
+  "lat": 50.86472,
+  "lon": 16.70972,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 33",
+   "MUX-2 ch 47",
+   "MUX-3 ch 25",
+   "MUX-4 ch 22",
+   "MUX-6 ch 46",
+   "MUX-8 ch 6"
+  ],
+  "erpKw": 100,
+  "groundM": 693,
+  "antennaM": 125
+ },
+ {
+  "id": "pl-wroclaw-zorawina",
+  "name": "Wrocław Żórawina",
+  "lat": 50.98306,
+  "lon": 17.02111,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 33",
+   "MUX-2 ch 47",
+   "MUX-3 ch 25",
+   "MUX-6 ch 46"
+  ],
+  "polarization": "H",
+  "erpKw": 30,
+  "groundM": 130,
+  "antennaM": 200
+ },
+ {
+  "id": "pl-wysoka-g-sw-anny",
+  "name": "Wysoka g. Św. Anny",
+  "lat": 50.46528,
+  "lon": 18.15444,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34",
+   "MUX-8 ch 6"
+  ],
+  "polarization": "H",
+  "erpKw": 30,
+  "groundM": 388,
+  "antennaM": 82
+ },
+ {
+  "id": "pl-wysoka-wies-dylewska-gora",
+  "name": "Wysoka Wieś Dylewska Góra",
+  "lat": 53.54917,
+  "lon": 19.94,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 23"
+  ],
+  "polarization": "H",
+  "erpKw": 10,
+  "groundM": 312,
+  "antennaM": 55
+ },
+ {
+  "id": "pl-zabrze-ec-wolnosci",
+  "name": "Zabrze EC Wolności",
+  "lat": 50.29889,
+  "lon": 18.81194,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 23",
+   "MUX-3 ch 41",
+   "MUX-6 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 20,
+  "groundM": 273,
+  "antennaM": 140
+ },
+ {
+  "id": "pl-zahoczewie-szerokie",
+  "name": "Zahoczewie Szerokie",
+  "lat": 49.39194,
+  "lon": 22.29417,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 488,
+  "antennaM": 40
+ },
+ {
+  "id": "pl-zakopane-gubalowka",
+  "name": "Zakopane Gubałówka",
+  "lat": 49.30806,
+  "lon": 19.93639,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 43",
+   "MUX-2 ch 36",
+   "MUX-3 ch 34",
+   "MUX-6 ch 28",
+   "MUX-8 ch 7"
+  ],
+  "erpKw": 20,
+  "groundM": 1117,
+  "antennaM": 97
+ },
+ {
+  "id": "pl-zamosc-tarnawatka",
+  "name": "Zamość Tarnawatka",
+  "lat": 50.52338,
+  "lon": 23.39694,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 34",
+   "MUX-2 ch 39",
+   "MUX-3 ch 36",
+   "MUX-4 ch 32",
+   "MUX-6 ch 35",
+   "MUX-8 ch 12"
+  ],
+  "polarization": "H",
+  "erpKw": 50,
+  "groundM": 317,
+  "antennaM": 143
+ },
+ {
+  "id": "pl-zaskrodzie",
+  "name": "Zaskrodzie",
+  "lat": 53.38389,
+  "lon": 22.045,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 35"
+  ],
+  "polarization": "H",
+  "erpKw": 3.2,
+  "groundM": 120,
+  "antennaM": 93
+ },
+ {
+  "id": "pl-zatwarnica",
+  "name": "Zatwarnica",
+  "lat": 49.23139,
+  "lon": 22.53944,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 29"
+  ],
+  "polarization": "H",
+  "erpKw": 0.017,
+  "groundM": 680,
+  "antennaM": 60
+ },
+ {
+  "id": "pl-zawoja-g-kolisty-gron",
+  "name": "Zawoja g. Kolisty Groń",
+  "lat": 49.62861,
+  "lon": 19.51722,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.02,
+  "groundM": 700,
+  "antennaM": 28
+ },
+ {
+  "id": "pl-zawoja-g-miskowcowa",
+  "name": "Zawoja g. Miśkowcowa",
+  "lat": 49.65778,
+  "lon": 19.5425,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 34"
+  ],
+  "polarization": "H",
+  "erpKw": 0.013,
+  "groundM": 717,
+  "antennaM": 28
+ },
+ {
+  "id": "pl-zduny-cukrownia",
+  "name": "Zduny Cukrownia",
+  "lat": 51.64889,
+  "lon": 17.36472,
+  "country": "PL",
+  "channels": [
+   "MUX-8 ch 6"
+  ],
+  "polarization": "V",
+  "erpKw": 0.8,
+  "groundM": 125,
+  "antennaM": 76
+ },
+ {
+  "id": "pl-zgorzelec-ul-gorna",
+  "name": "Zgorzelec ul. Górna",
+  "lat": 51.15333,
+  "lon": 15.00444,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 24"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 220,
+  "antennaM": 22
+ },
+ {
+  "id": "pl-zielona-gora-jemiolow",
+  "name": "Zielona Góra Jemiołów",
+  "lat": 52.34667,
+  "lon": 15.27606,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 38",
+   "MUX-2 ch 45",
+   "MUX-3 ch 32",
+   "MUX-4 ch 26",
+   "MUX-6 ch 21",
+   "MUX-8 ch 8"
+  ],
+  "erpKw": 120,
+  "groundM": 160,
+  "antennaM": 305
+ },
+ {
+  "id": "pl-zielona-gora-ul-ptasia",
+  "name": "Zielona Góra ul. Ptasia",
+  "lat": 51.92667,
+  "lon": 15.49278,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 45",
+   "MUX-3 ch 32",
+   "MUX-6 ch 21"
+  ],
+  "polarization": "H",
+  "erpKw": 2.5,
+  "groundM": 186,
+  "antennaM": 53
+ },
+ {
+  "id": "pl-zagan-wichow",
+  "name": "Żagań Wichów",
+  "lat": 51.74694,
+  "lon": 15.48,
+  "country": "PL",
+  "channels": [
+   "MUX-1 ch 30",
+   "MUX-2 ch 45",
+   "MUX-3 ch 32",
+   "MUX-4 ch 22",
+   "MUX-6 ch 21",
+   "MUX-8 ch 8"
+  ],
+  "erpKw": 100,
+  "groundM": 155,
+  "antennaM": 270
+ },
+ {
+  "id": "pl-zegiestow-wies-g-cypel",
+  "name": "Żegiestów Wieś g. Cypel",
+  "lat": 49.37472,
+  "lon": 20.79278,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.016,
+  "groundM": 500,
+  "antennaM": 33
+ },
+ {
+  "id": "pl-zegiestow-zdroj-g-kiczera",
+  "name": "Żegiestów Zdrój g. Kiczera",
+  "lat": 49.35,
+  "lon": 20.80472,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 22"
+  ],
+  "polarization": "H",
+  "erpKw": 0.011,
+  "groundM": 538,
+  "antennaM": 24
+ },
+ {
+  "id": "pl-zywiec-g-grojec",
+  "name": "Żywiec g. Grojec",
+  "lat": 49.65972,
+  "lon": 19.19611,
+  "country": "PL",
+  "channels": [
+   "MUX-3 ch 41"
+  ],
+  "polarization": "H",
+  "erpKw": 0.01,
+  "groundM": 612,
+  "antennaM": 21
+ }
+]
